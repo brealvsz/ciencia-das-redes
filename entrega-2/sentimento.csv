@@ -1,0 +1,864 @@
+no_id,track_name,artist_name,ano,grupo,n_palavras,neg,neu,pos,compound
+0,Mágica,Os Mutantes,1969,ditadura,150,0.0,0.977,0.023,0.4939
+1,Rico Sem Dinheiro,Evinha,1971,ditadura,166,0.184,0.616,0.2,0.802
+2,Que Loucura,"Rita Lee, Roberto De Carvalho",1978,ditadura,162,0.345,0.614,0.041,-0.9965
+3,1964 II,Ney Matogrosso,1975,ditadura,153,0.034,0.731,0.235,0.9912
+4,Flagra,"Rita Lee, Roberto De Carvalho",1982,ditadura,127,0.088,0.846,0.066,0.3753
+5,Apesar de Você,Chico Buarque,1970,ditadura,273,0.122,0.651,0.226,0.9755
+6,Prisioneira Do Amor,Rita Lee,1970,ditadura,175,0.097,0.797,0.106,0.6808
+7,Sampa,Caetano Veloso,1978,ditadura,231,0.12,0.794,0.086,0.296
+8,O Que Foi Feito Devera De Vera,"Elis Regina, Milton Nascimento",1978,ditadura,86,0.055,0.826,0.118,0.7461
+9,Baila Comigo,"Rita Lee, Roberto De Carvalho",1980,ditadura,323,0.178,0.79,0.032,-0.9909
+10,Camelo,Tom Zé,1968,ditadura,241,0.115,0.808,0.077,-0.797
+11,O Homem,Raul Seixas,1976,ditadura,189,0.049,0.843,0.108,0.9169
+12,Mal Secreto,Gal Costa,1971,ditadura,184,0.348,0.575,0.076,-0.9958
+13,Ui Você inventa,Tom Zé,1976,ditadura,193,0.187,0.403,0.41,0.9939
+14,Não há cabeça,Ney Matogrosso,1980,ditadura,188,0.208,0.567,0.225,0.7269
+15,Doce Vampiro,Rita Lee,1979,ditadura,145,0.067,0.767,0.166,0.9387
+16,Triste Bahia,Caetano Veloso,1972,ditadura,240,0.217,0.747,0.037,-0.9913
+17,Fica,Chico Buarque,1979,ditadura,188,0.123,0.645,0.232,0.9801
+18,Soy Loco Por Ti América,Caetano Veloso,1967,ditadura,387,0.092,0.89,0.018,-0.9801
+19,Saudosa Maloca,Adoniran Barbosa,1974,ditadura,186,0.064,0.72,0.216,0.9912
+20,Sangue latino,Secos & Molhados,1973,ditadura,72,0.217,0.724,0.059,-0.875
+21,As Mariposa,Adoniran Barbosa,1974,ditadura,186,0.023,0.843,0.134,0.9659
+22,Corre-Corre,"Rita Lee, Roberto De Carvalho",1979,ditadura,206,0.127,0.838,0.036,-0.9657
+23,Meu Caro Amigo,Chico Buarque,1976,ditadura,354,0.087,0.759,0.154,0.9753
+24,Coisas Da Vida,Rita Lee,1976,ditadura,196,0.177,0.778,0.045,-0.9761
+25,Pa-ran-pan-pan,Ney Matogrosso,1976,ditadura,324,0.053,0.947,0.0,-0.9595
+26,Senhor F,Os Mutantes,1968,ditadura,121,0.091,0.829,0.079,-0.3291
+27,Tititi Galinhagem,"Rita Lee, Roberto De Carvalho",1981,ditadura,114,0.075,0.879,0.046,-0.0571
+28,Napoleão,Ney Matogrosso,1980,ditadura,222,0.227,0.754,0.019,-0.992
+29,Tiroleite,Rita Lee,1972,ditadura,198,0.054,0.829,0.117,0.8818
+30,Trocando Em Miúdos,Chico Buarque,1978,ditadura,140,0.068,0.717,0.214,0.979
+31,O Que Será A Flor Da Pele,"Milton Nascimento, Chico Buarque",1976,ditadura,270,0.185,0.798,0.017,-0.9893
+32,Da cor do pecado,Ney Matogrosso,1977,ditadura,149,0.118,0.651,0.23,0.9414
+33,Fica Mal Com Deus,Geraldo Vandre,1964,ditadura,90,0.341,0.555,0.104,-0.9826
+34,Trepa no coqueiro,Ney Matogrosso,1976,ditadura,196,0.118,0.882,0.0,-0.9736
+35,O Sonho Acabou,Gilberto Gil,1972,ditadura,234,0.161,0.796,0.043,-0.9726
+36,O Circo,"Rita Lee, Roberto De Carvalho",1982,ditadura,115,0.088,0.762,0.15,0.8126
+37,Passageiro,Tom Zé,1970,ditadura,154,0.027,0.771,0.202,0.9774
+38,Abre-Te Sésamo,Raul Seixas,1980,ditadura,175,0.118,0.838,0.044,-0.862
+39,Dê Um Rolê,Gal Costa,1971,ditadura,112,0.034,0.719,0.247,0.9808
+40,Carta Ao Tom 74,"Vinícius de Moraes, Toquinho, Quarteto Em Cy",1974,ditadura,190,0.077,0.604,0.32,0.9956
+41,Mosca Na Sopa,Raul Seixas,1973,ditadura,356,0.066,0.907,0.027,-0.8573
+42,Roda-Viva,Chico Buarque,1968,ditadura,273,0.102,0.833,0.065,-0.8922
+43,Beija-me,Rita Lee,1972,ditadura,71,0.203,0.598,0.199,0.5719
+44,Dos cruces,Ney Matogrosso,1978,ditadura,154,0.036,0.879,0.085,0.8402
+45,Loteria Da Babilônia,Raul Seixas,1974,ditadura,198,0.076,0.694,0.23,0.9797
+46,Seu Waldir,Ave Sangria,1974,ditadura,218,0.164,0.685,0.151,0.3818
+47,Dos Cruces,Milton Nascimento,1972,ditadura,153,0.036,0.875,0.089,0.8619
+48,Eu Vou Me Salvar,Rita Lee,1970,ditadura,115,0.014,0.888,0.099,0.8779
+49,Cais,Milton Nascimento,1972,ditadura,68,0.104,0.715,0.18,0.7269
+50,Os Escravos De Jó,"Milton Nascimento, Clementina De Jesus",1973,ditadura,36,0.108,0.686,0.206,0.7184
+51,Ando Meio Desligado,Os Mutantes,1970,ditadura,201,0.305,0.526,0.169,-0.9937
+52,Mutantes E Seus Cometas No País Do Baurets,Os Mutantes,1972,ditadura,122,0.205,0.743,0.052,-0.9306
+53,Madalena Foi Pro Mar,Chico Buarque,1966,ditadura,73,0.184,0.787,0.029,-0.8807
+54,Olha Maria,Chico Buarque,1971,ditadura,137,0.19,0.713,0.097,-0.9356
+55,Flores Astrais,Secos & Molhados,1974,ditadura,57,0.101,0.899,0.0,-0.6597
+56,Um índio,Ney Matogrosso,1980,ditadura,222,0.025,0.865,0.11,0.8807
+57,Haleluia,Os Mutantes,1970,ditadura,55,0.0,1.0,0.0,0.0
+58,Eles,Caetano Veloso,1967,ditadura,289,0.189,0.666,0.146,-0.9607
+59,Menino Bonito,Rita Lee,1974,ditadura,105,0.092,0.714,0.193,0.9188
+60,Com A Boca No Mundo,Rita Lee,1976,ditadura,194,0.157,0.754,0.089,-0.9474
+61,Maluco beleza,Raul Seixas,1977,ditadura,120,0.055,0.567,0.377,0.99
+62,Adeus Maria Fulô,Os Mutantes,1968,ditadura,121,0.315,0.596,0.089,-0.9902
+63,Favorita,"Rita Lee, Roberto De Carvalho",1981,ditadura,69,0.063,0.732,0.205,0.8979
+64,Namorinho de Portão,"Tom Zé, Os Versateis",1968,ditadura,185,0.169,0.678,0.154,-0.0404
+65,Dune Buggy,Os Mutantes,1972,ditadura,363,0.022,0.978,0.0,-0.7762
+66,Esperar Pra Ver,Evinha,1971,ditadura,103,0.124,0.876,0.0,-0.7684
+67,Deus Lhe Pague,Chico Buarque,1971,ditadura,176,0.13,0.687,0.183,0.836
+68,Beijo Exagerado,Os Mutantes,1972,ditadura,336,0.111,0.732,0.156,0.9529
+69,Como Nossos Pais,Belchior,1976,ditadura,330,0.149,0.707,0.144,-0.7003
+70,Homem de Neanderthal,Ney Matogrosso,1975,ditadura,43,0.117,0.774,0.109,-0.1027
+71,Pirataria,Rita Lee,1975,ditadura,191,0.389,0.541,0.07,-0.9956
+72,Frique Comigo,Rita Lee,1972,ditadura,98,0.123,0.635,0.243,0.8309
+73,Troca Toca,Rita Lee,1976,ditadura,77,0.125,0.738,0.137,0.2263
+74,Saúde,"Rita Lee, Roberto De Carvalho",1981,ditadura,82,0.168,0.646,0.186,0.4468
+75,Cartomante,Ivan Lins,1978,ditadura,233,0.149,0.762,0.089,-0.8834
+76,Superfície Do Planeta,Rita Lee,1972,ditadura,80,0.031,0.887,0.082,0.4404
+77,Superbacana,Caetano Veloso,1967,ditadura,140,0.112,0.878,0.01,-0.8885
+78,Menina amanhã de manhã,Tom Zé,1972,ditadura,370,0.081,0.793,0.127,0.959
+79,Mutante,"Rita Lee, Roberto De Carvalho",1981,ditadura,168,0.234,0.708,0.058,-0.9844
+80,Superstafa,Rita Lee,1976,ditadura,164,0.061,0.626,0.313,0.995
+81,Idade de ouro,Ney Matogrosso,1975,ditadura,127,0.032,0.772,0.196,0.9648
+82,Benvinda,Os Mutantes,1971,ditadura,73,0.085,0.776,0.139,0.5423
+83,Perola Negra,Gal Costa,1971,ditadura,248,0.022,0.944,0.034,0.7783
+84,Jogo De Calçada,Os Mutantes,1970,ditadura,302,0.054,0.876,0.07,0.631
+85,Preciso Urgentemente Encontrar Um Amigo,Os Mutantes,1970,ditadura,125,0.027,0.78,0.192,0.9674
+86,Madalena do Jucu,Martinho Da Vila,1980,ditadura,246,0.013,0.875,0.112,0.9463
+87,Ardente,Ney Matogrosso,1978,ditadura,210,0.194,0.575,0.231,0.8218
+88,Credo,Milton Nascimento,1978,ditadura,120,0.045,0.761,0.194,0.9584
+89,Paisagem Da Janela,Lô Borges,1972,ditadura,147,0.148,0.703,0.149,-0.6908
+90,Para Lennon E McCartney,Milton Nascimento,1970,ditadura,120,0.286,0.703,0.011,-0.9808
+91,London London,Caetano Veloso,1971,ditadura,311,0.0,0.994,0.006,0.2263
+92,Filme De Terror,Sérgio Sampaio,1973,ditadura,127,0.184,0.769,0.047,-0.9337
+93,Jorge Maravilha,Chico Buarque,1974,ditadura,196,0.161,0.478,0.361,0.9961
+94,Modinha,"Rita Lee, Roberto De Carvalho",1978,ditadura,146,0.205,0.704,0.091,-0.97
+95,Banho De Lua,Os Mutantes,1969,ditadura,167,0.032,0.758,0.21,0.9861
+96,Como Dois e Dois,Roberto Carlos,1971,ditadura,165,0.216,0.535,0.249,0.9256
+97,Pra não dizer que não falei das flores,Geraldo Vandre,1968,ditadura,265,0.207,0.76,0.034,-0.9892
+98,Açúcar Candy,Ney Matogrosso,1975,ditadura,27,0.09,0.804,0.106,0.128
+99,Fruto Proibido,Rita Lee,1975,ditadura,102,0.204,0.554,0.242,0.8267
+100,Enquanto Seu Lobo Não Vem,Caetano Veloso,1968,ditadura,206,0.0,0.936,0.064,0.9274
+101,Último drama,Ney Matogrosso,1978,ditadura,90,0.195,0.606,0.199,0.34
+102,O Que É O Que É,Gonzaguinha,1982,ditadura,482,0.14,0.475,0.385,0.9994
+103,De Tanto Amor,Evinha,1971,ditadura,142,0.105,0.716,0.179,0.8885
+104,O Que Será A Flor Da Terra,"Chico Buarque, Milton Nascimento",1976,ditadura,314,0.226,0.734,0.04,-0.9952
+105,Papai Me Empresta O Carro,Rita Lee,1979,ditadura,249,0.234,0.65,0.117,-0.9848
+106,Orra Meu,"Rita Lee, Roberto De Carvalho",1980,ditadura,274,0.069,0.89,0.041,-0.6351
+107,Carcará,Maria Bethânia,1965,ditadura,214,0.303,0.649,0.048,-0.9965
+108,Acalanto,Chico Buarque,1971,ditadura,43,0.427,0.573,0.0,-0.9485
+109,Ilegal,Roberto Carlos,1976,ditadura,231,0.253,0.607,0.14,-0.9867
+110,Ando meio desligado,Ney Matogrosso,1980,ditadura,64,0.242,0.6,0.158,-0.8945
+111,Hino Do Senhor Do Bonfim,"Gal Costa, Gilberto Gil, Os Mutantes, Caetano Veloso",1968,ditadura,124,0.0,0.65,0.35,0.9911
+112,Alegria,Caetano Veloso,1967,ditadura,179,0.161,0.721,0.118,-0.5672
+113,Terral,"Ednardo, Amelinha, Belchior",1973,ditadura,66,0.043,0.94,0.016,-0.4215
+114,Revoluções por Minuto,RPM,1984,ditadura,97,0.268,0.732,0.0,-0.9769
+115,Saídas E Bandeiras Nº 2,"Milton Nascimento, Beto Guedes",1972,ditadura,66,0.206,0.727,0.067,-0.7929
+116,Lady,Os Mutantes,1971,ditadura,63,0.115,0.82,0.065,-0.5423
+117,Tudo Foi Feito Pelo Sol,Os Mutantes,1974,ditadura,66,0.022,0.637,0.341,0.9705
+118,Metrô Linha 743,Raul Seixas,1984,ditadura,342,0.171,0.726,0.103,-0.981
+119,Mamãe Natureza,Rita Lee,1974,ditadura,59,0.172,0.785,0.043,-0.8114
+120,Eu Sou Aquele Que Disse,Sérgio Sampaio,1973,ditadura,267,0.414,0.568,0.017,-0.9992
+121,Arrombou A Festa,Rita Lee,1976,ditadura,262,0.112,0.643,0.244,0.9924
+122,Comentário a respeito de John,Belchior,1979,ditadura,139,0.146,0.763,0.092,-0.5859
+123,Saudade Dos Aviões Da Panair Conversando No Bar,Milton Nascimento,1975,ditadura,268,0.172,0.774,0.055,-0.981
+124,Sapato 36,Raul Seixas,1975,ditadura,202,0.113,0.748,0.139,0.4606
+125,Aquele Abraço,Gilberto Gil,1969,ditadura,151,0.0,0.728,0.272,0.9916
+126,Parque Industrial,"Gilberto Gil, Caetano Veloso, Gal Costa, Os Mutantes",1968,ditadura,183,0.045,0.782,0.174,0.969
+127,Trem Fantasma,Os Mutantes,1968,ditadura,162,0.134,0.683,0.183,0.9062
+128,José,Rita Lee,1970,ditadura,29,0.251,0.612,0.136,-0.6293
+129,Eu Quero É Botar Meu Bloco Na Rua,Sérgio Sampaio,1973,ditadura,213,0.093,0.89,0.017,-0.882
+130,Cinema Olympia,Gal Costa,1969,ditadura,172,0.093,0.868,0.039,-0.7506
+131,Cidadão Da Terra,Os Mutantes,1974,ditadura,137,0.087,0.846,0.068,-0.2263
+132,Desalento,Chico Buarque,1971,ditadura,110,0.147,0.723,0.13,-0.2732
+133,O Toque,Rita Lee,1975,ditadura,174,0.067,0.84,0.093,0.644
+134,Rejeição,Ney Matogrosso,1978,ditadura,154,0.278,0.669,0.053,-0.9888
+135,João E Maria,"Nara Leão, Chico Buarque",1977,ditadura,177,0.143,0.711,0.146,0.3597
+136,Mundo Novo,Elis Regina,1976,ditadura,88,0.032,0.89,0.077,0.5994
+137,Nuvem Passageira,Hermes Aquino,1976,ditadura,259,0.074,0.809,0.117,0.9393
+138,Sucesso,Rita Lee,1970,ditadura,144,0.011,0.824,0.165,0.9744
+139,Conversando No Bar,Elis Regina,1976,ditadura,383,0.178,0.761,0.061,-0.9907
+140,Pesadelo,MPB4,1972,ditadura,169,0.231,0.618,0.151,-0.946
+141,Cadê,"Milton Nascimento, Nico e Telo",1973,ditadura,86,0.115,0.683,0.202,0.8796
+142,O Cio Da Terra,"Chico Buarque, Milton Nascimento",1977,ditadura,168,0.058,0.785,0.157,0.9349
+143,Tô Voltando,Simone,1979,ditadura,160,0.014,0.927,0.059,0.7959
+144,O seu amor,Ney Matogrosso,1980,ditadura,72,0.065,0.596,0.339,0.969
+145,Circulo Vicioso,Rita Lee,1974,ditadura,58,0.278,0.687,0.035,-0.939
+146,Departamento De Criação,Rita Lee,1976,ditadura,165,0.348,0.526,0.126,-0.9919
+147,Acabou Chorare,Novos Baianos,1972,ditadura,175,0.0,0.822,0.178,0.9834
+148,Pedro Pedreiro,Chico Buarque,1966,ditadura,297,0.102,0.766,0.132,0.8336
+149,Vida De Cachorro,Os Mutantes,1972,ditadura,59,0.107,0.725,0.169,0.4939
+150,Milagre Dos Peixes,Milton Nascimento,1973,ditadura,122,0.176,0.754,0.071,-0.9246
+151,Tic tac do meu coração,Ney Matogrosso,1978,ditadura,109,0.192,0.658,0.149,-0.4692
+152,Antonico,Gal Costa,1971,ditadura,159,0.027,0.804,0.169,0.9768
+153,Saravá,Os Mutantes,1971,ditadura,112,0.027,0.66,0.313,0.9878
+154,Ando Jururu,Rita Lee,1974,ditadura,58,0.022,0.951,0.026,0.0516
+155,O Canto Da Ema,Gilberto Gil,1972,ditadura,442,0.12,0.633,0.247,0.9959
+156,Mania De Você,Rita Lee,1979,ditadura,207,0.092,0.64,0.268,0.9893
+157,Le Premier Bonheur Du Jour,Os Mutantes,1968,ditadura,76,0.0,1.0,0.0,0.0
+158,Agora Só Falta Você,Rita Lee,1975,ditadura,173,0.094,0.731,0.175,0.9313
+159,Universo No Teu Corpo,Taiguara,1970,ditadura,224,0.091,0.68,0.228,0.9896
+160,O Carimbador Maluco,Raul Seixas,1983,ditadura,228,0.134,0.686,0.18,0.933
+161,Tropicália,Caetano Veloso,1967,ditadura,347,0.071,0.762,0.167,0.9777
+162,Lady Babel,Rita Lee,1976,ditadura,178,0.094,0.791,0.115,0.6103
+163,Ovelha Negra,Rita Lee,1975,ditadura,136,0.156,0.754,0.09,-0.8126
+164,Maria Mole,Rita Lee,1979,ditadura,215,0.059,0.843,0.098,0.9111
+165,Coração Materno,Caetano Veloso,1968,ditadura,184,0.193,0.674,0.132,-0.9348
+166,Andança,Beth Carvalho,1979,ditadura,241,0.052,0.861,0.087,0.8979
+167,Que Bandeira,Evinha,1971,ditadura,268,0.181,0.742,0.077,-0.9788
+168,Cachorro vira lata,Ney Matogrosso,1978,ditadura,124,0.109,0.868,0.023,-0.8442
+169,Menina Jesus,Tom Zé,1978,ditadura,199,0.043,0.714,0.243,0.9945
+170,Brasil Pandeiro,Novos Baianos,1972,ditadura,315,0.043,0.908,0.05,0.7184
+171,Caminhante Noturno,Os Mutantes,1969,ditadura,123,0.099,0.807,0.094,0.1027
+172,Chão De Estrelas,Os Mutantes,1970,ditadura,152,0.041,0.793,0.166,0.9517
+173,Iracema,Adoniran Barbosa,1974,ditadura,149,0.08,0.654,0.266,0.9854
+174,San Vicente,Milton Nascimento,1972,ditadura,112,0.196,0.758,0.046,-0.9349
+175,Já Fui Uma Brasa,Adoniran Barbosa,1974,ditadura,212,0.0,0.944,0.056,0.897
+176,A gaivota,Ney Matogrosso,1976,ditadura,113,0.013,0.769,0.218,0.975
+177,Cara de Boi,Bezerra Da Silva,1976,ditadura,200,0.175,0.702,0.124,-0.9096
+178,Bandolero,Ney Matogrosso,1978,ditadura,120,0.081,0.887,0.032,-0.6696
+179,O Mestre Sala Dos Mares,Elis Regina,1974,ditadura,143,0.131,0.765,0.104,-0.614
+180,Primavera nos dentes,Secos & Molhados,1973,ditadura,46,0.241,0.64,0.119,-0.6705
+181,Let Me Sing,Raul Seixas,1972,ditadura,325,0.121,0.835,0.045,-0.9741
+182,Precisamos De Irmãos,Rita Lee,1970,ditadura,129,0.057,0.723,0.22,0.9761
+183,Cantor De Mambo,Os Mutantes,1972,ditadura,196,0.021,0.852,0.126,0.9715
+184,Dançar Pra Não Dançar,Rita Lee,1975,ditadura,111,0.095,0.761,0.144,0.7003
+185,Fé Cega,"Beto Guedes, Milton Nascimento",1975,ditadura,172,0.052,0.626,0.322,0.9929
+186,Geni E O Zepelim,Chico Buarque,1978,ditadura,420,0.089,0.783,0.128,0.9207
+187,Velha Roupa Colorida,Elis Regina,1976,ditadura,366,0.152,0.633,0.215,0.984
+188,Metamorfose Ambulante,Raul Seixas,1973,ditadura,289,0.051,0.843,0.107,0.967
+189,Mal necessário,Ney Matogrosso,1978,ditadura,184,0.181,0.68,0.14,-0.8765
+190,Luz Do Sol,Gal Costa,1971,ditadura,146,0.03,0.826,0.143,0.9371
+191,A Minha Menina,Os Mutantes,1968,ditadura,191,0.038,0.719,0.244,0.9923
+192,Assum Preto,Gal Costa,1971,ditadura,143,0.197,0.665,0.138,-0.8232
+193,Flor de Lis,Djavan,1976,ditadura,282,0.115,0.692,0.193,0.9815
+194,Qualquer Bobagem,Os Mutantes,1969,ditadura,145,0.112,0.781,0.107,0.6369
+195,Aluga-Se,Raul Seixas,1980,ditadura,218,0.116,0.798,0.086,-0.6973
+196,Caso Sério,"Rita Lee, Roberto De Carvalho",1980,ditadura,132,0.038,0.755,0.207,0.9743
+197,A Hora E A Vez Do Cabelo Nascer,Os Mutantes,1972,ditadura,66,0.091,0.909,0.0,-0.6458
+198,Clube Da Esquina Nº 2,Milton Nascimento,1972,ditadura,129,0.06,0.895,0.045,-0.2023
+199,Mamãe Eu Não Queria,Raul Seixas,1984,ditadura,269,0.229,0.668,0.103,-0.9759
+200,Airecillos,Ney Matogrosso,1976,ditadura,155,0.013,0.913,0.074,0.8689
+201,Deus Te Abençõe,Adoniran Barbosa,1974,ditadura,159,0.017,0.762,0.221,0.982
+202,Cravo E Canela,"Milton Nascimento, Lô Borges",1972,ditadura,191,0.122,0.878,0.0,-0.9673
+203,You Dont Know Me,Caetano Veloso,1972,ditadura,304,0.0,0.992,0.008,0.3527
+204,Eu Só Penso Em Te Ajudar,Os Mutantes,1974,ditadura,189,0.044,0.889,0.067,0.6449
+205,Expresso 2222,Gilberto Gil,1972,ditadura,276,0.05,0.844,0.106,0.936
+206,Prelúdio,Raul Seixas,1974,ditadura,63,0.0,1.0,0.0,0.0
+207,Valsinha,Chico Buarque,1971,ditadura,144,0.092,0.721,0.187,0.9485
+208,O bêbado e a equilibrista,Elis Regina,1979,ditadura,133,0.151,0.723,0.126,-0.3595
+209,Super Heróis,Raul Seixas,1974,ditadura,272,0.115,0.738,0.147,0.9177
+210,Sebastiana,"Gilberto Gil, Gal Costa",1969,ditadura,216,0.068,0.91,0.022,-0.8126
+211,Bye Bye Brasil,Chico Buarque,1979,ditadura,347,0.056,0.803,0.141,0.983
+212,É Proibido Proibir,"Caetano Veloso, Os Mutantes",1968,ditadura,216,0.279,0.566,0.155,-0.9796
+213,Paranóia,Raul Seixas,1974,ditadura,293,0.198,0.49,0.312,0.997
+214,Meu Amigo Pedro,Raul Seixas,1976,ditadura,251,0.144,0.756,0.1,-0.8922
+215,Boneca cobiçada,Ney Matogrosso,1977,ditadura,100,0.193,0.68,0.126,-0.7003
+216,Coragem Pra Suportar,Gilberto Gil,1968,ditadura,66,0.028,0.671,0.301,0.9643
+217,Feira Moderna,Evinha,1971,ditadura,97,0.263,0.59,0.146,-0.926
+218,Bom Dia Tristeza,Adoniran Barbosa,1974,ditadura,55,0.366,0.542,0.092,-0.967
+219,Mamãe,Gal Costa,1968,ditadura,187,0.166,0.682,0.152,0.5994
+220,Como O Diabo Gosta,Belchior,1976,ditadura,104,0.168,0.805,0.027,-0.8898
+221,Alucinação,Belchior,1976,ditadura,373,0.112,0.747,0.14,0.8405
+222,Barriga Da Mamãe,"Rita Lee, Roberto De Carvalho",1982,ditadura,149,0.086,0.914,0.0,-0.8735
+223,Arrombou O Cofre,"Rita Lee, Roberto De Carvalho",1983,ditadura,181,0.11,0.857,0.033,-0.9269
+224,Não existe pecado ao sul do Equador,Ney Matogrosso,1978,ditadura,141,0.274,0.676,0.05,-0.984
+225,Fé menino,Ney Matogrosso,1978,ditadura,76,0.0,0.75,0.25,0.9538
+226,Véspera De Natal,Adoniran Barbosa,1974,ditadura,87,0.141,0.799,0.061,-0.7964
+227,Rockixe,Raul Seixas,1973,ditadura,358,0.083,0.838,0.079,0.4853
+228,Back In Bahia,Gilberto Gil,1972,ditadura,358,0.079,0.869,0.052,-0.7506
+229,Soy Loco Por Ti America,Caetano Veloso,1967,ditadura,429,0.084,0.9,0.016,-0.9801
+230,Debaixo dos Caracóis dos Seus Cabelos,Roberto Carlos,1971,ditadura,220,0.078,0.823,0.099,0.1531
+231,Podres Poderes,Caetano Veloso,1984,ditadura,372,0.148,0.812,0.039,-0.9924
+232,Swing de Campo Grande,Novos Baianos,1972,ditadura,314,0.084,0.705,0.211,0.9899
+233,Dia 36,Os Mutantes,1969,ditadura,156,0.164,0.732,0.104,-0.6486
+234,Trem De Doido,Lô Borges,1972,ditadura,210,0.158,0.733,0.109,-0.8481
+235,Quero Sambar Meu Bem,Tom Zé,1968,ditadura,230,0.188,0.702,0.11,-0.9686
+236,Sabia,Chico Buarque,1968,ditadura,105,0.162,0.764,0.074,-0.7783
+237,Divino Maravilhoso,Gal Costa,1969,ditadura,234,0.459,0.394,0.147,-0.9968
+238,Pirata Cigano,"Rita Lee, Roberto De Carvalho",1982,ditadura,165,0.058,0.686,0.257,0.9921
+239,Sonho De Icaro,Biafra,1984,ditadura,248,0.033,0.767,0.199,0.9913
+240,Acorda Amor,Chico Buarque,1974,ditadura,166,0.282,0.639,0.079,-0.9822
+241,Maria Maria,Milton Nascimento,1978,ditadura,196,0.07,0.712,0.218,0.9848
+242,Samba De Orly,Chico Buarque,1971,ditadura,134,0.07,0.766,0.164,0.9287
+243,Happy End,Tom Zé,1972,ditadura,196,0.304,0.491,0.205,-0.9864
+244,Tratos À Bola,Rita Lee,1974,ditadura,161,0.122,0.843,0.036,-0.8555
+245,Cante uma canção de amor,Ney Matogrosso,1976,ditadura,86,0.082,0.644,0.274,0.9705
+246,Tem gente com fome,Ney Matogrosso,1979,ditadura,132,0.25,0.75,0.0,-0.9761
+247,Tema De Adão,Evinha,1971,ditadura,120,0.148,0.66,0.193,0.2732
+248,Fruta Gogóia,Gal Costa,1971,ditadura,46,0.048,0.852,0.1,0.34
+249,Roda Viva,MPB4,1968,ditadura,306,0.088,0.808,0.104,0.631
+250,Só Quero,Evinha,1971,ditadura,156,0.051,0.707,0.243,0.9825
+251,Funeral de um Lavrador,Chico Buarque,1968,ditadura,164,0.093,0.816,0.091,0.1779
+252,Falando de amor,Ney Matogrosso,1978,ditadura,121,0.185,0.631,0.184,0.5984
+253,Mãe preta Barco negro,Ney Matogrosso,1975,ditadura,126,0.201,0.697,0.102,-0.9231
+254,Postal de amor,Ney Matogrosso,1976,ditadura,158,0.076,0.792,0.132,0.875
+255,Balada Do Louco,Os Mutantes,1972,ditadura,184,0.23,0.497,0.273,0.9517
+256,Portugal De Navio,Os Mutantes,1971,ditadura,116,0.146,0.634,0.22,0.8625
+257,Sangrando,Gonzaguinha,1980,ditadura,112,0.091,0.753,0.157,0.8126
+258,O Relógio,Os Mutantes,1968,ditadura,91,0.072,0.82,0.107,0.4404
+259,Sensual,Ney Matogrosso,1978,ditadura,137,0.115,0.7,0.185,0.8481
+260,Cada lugar na sua coisa,Sérgio Sampaio,1976,ditadura,73,0.0,1.0,0.0,0.0
+261,Macarrão Com Linguiça E Pimentão,Rita Lee,1970,ditadura,85,0.08,0.819,0.101,0.2315
+262,O Contrário De Nada É Nada,Os Mutantes,1974,ditadura,193,0.124,0.792,0.084,-0.8402
+263,Aqui e agora,Ney Matogrosso,1976,ditadura,136,0.022,0.738,0.24,0.981
+264,É Preciso Dar Um Jeito,Erasmo Carlos,1971,ditadura,206,0.09,0.602,0.307,0.9946
+265,Pelo Amor De Deus,Milton Nascimento,1972,ditadura,107,0.043,0.617,0.34,0.9902
+266,26 Anos De Vida Normal,Erasmo Carlos,1971,ditadura,72,0.146,0.826,0.028,-0.8353
+267,Réquiem para Matraga,Geraldo Vandre,1979,ditadura,42,0.204,0.654,0.142,-0.4939
+268,Admirável Gado Novo,Zé Ramalho,1979,ditadura,208,0.126,0.732,0.142,0.8625
+269,Amanda,Taiguara,1971,ditadura,455,0.098,0.858,0.044,-0.9755
+270,Rádio Pirata,RPM,1984,ditadura,115,0.053,0.843,0.104,0.69
+271,O samba da minha terra,Novos Baianos,1972,ditadura,281,0.118,0.824,0.058,-0.9442
+272,Miserere Nobis,Gilberto Gil,1968,ditadura,295,0.042,0.938,0.019,-0.5574
+273,Bat Macumba,Os Mutantes,1968,ditadura,190,0.0,1.0,0.0,0.0
+274,Prova De Carinho,Adoniran Barbosa,1974,ditadura,165,0.073,0.784,0.142,0.9217
+275,Me Deixa Em Paz,"Milton Nascimento, Alaíde Costa",1972,ditadura,83,0.282,0.569,0.149,-0.875
+276,Sacramento,Milton Nascimento,1973,ditadura,91,0.149,0.79,0.06,-0.7964
+277,Menino Das Laranjas,Elis Regina,1965,ditadura,182,0.059,0.924,0.017,-0.6369
+278,Por Mera Coincidência,Evinha,1971,ditadura,155,0.114,0.729,0.156,0.8765
+279,Bruxa Amarela,Rita Lee,1976,ditadura,187,0.133,0.71,0.156,0.6445
+280,Angra,Ney Matogrosso,1978,ditadura,82,0.162,0.838,0.0,-0.9136
+281,Abertura,Raul Seixas,1973,ditadura,285,0.112,0.773,0.115,-0.296
+282,Disparada,Geraldo Vandre,1966,ditadura,272,0.178,0.749,0.073,-0.9838
+283,Vozes Da Seca,Luiz Gonzaga,1981,ditadura,141,0.113,0.8,0.087,-0.6114
+284,Tatibitati,"Rita Lee, Roberto De Carvalho",1981,ditadura,147,0.063,0.77,0.167,0.9625
+285,Terra Das Palmeiras,Taiguara,1969,ditadura,104,0.139,0.674,0.187,0.8452
+286,Redescobrir,Elis Regina,1979,ditadura,298,0.05,0.766,0.184,0.9908
+287,De Pés No Chão,Rita Lee,1974,ditadura,62,0.0,0.865,0.135,0.8131
+288,Cavaleiros Negros,Os Mutantes,1974,ditadura,145,0.125,0.695,0.18,0.6597
+289,Encantado Nature Boy,Ney Matogrosso,1978,ditadura,64,0.102,0.585,0.313,0.959
+290,Doce vampiro,Ney Matogrosso,1980,ditadura,146,0.067,0.77,0.163,0.9455
+291,Tatuagem,Elis Regina,1976,ditadura,125,0.095,0.818,0.087,-0.0129
+292,Metamorfose ambulante,Ney Matogrosso,1977,ditadura,264,0.055,0.829,0.116,0.967
+293,Não Pare Na Pista,Raul Seixas,1974,ditadura,258,0.213,0.574,0.212,0.7003
+294,Tuareg,Gal Costa,1969,ditadura,131,0.092,0.717,0.191,0.9136
+295,Maria Bethânia,Gal Costa,1971,ditadura,19,0.0,1.0,0.0,0.0
+296,As Aparências Enganam,Elis Regina,1979,ditadura,197,0.168,0.718,0.114,-0.6776
+297,Me rói,Ney Matogrosso,1978,ditadura,166,0.043,0.76,0.197,0.9741
+298,Jardins Da Babilônia,"Rita Lee, Roberto De Carvalho",1978,ditadura,195,0.267,0.691,0.042,-0.9905
+299,O Trem Azul,Lô Borges,1972,ditadura,110,0.043,0.853,0.105,0.5267
+300,A Chamada,Milton Nascimento,1973,ditadura,5,0.344,0.656,0.0,-0.2732
+301,Cor De Rosa Choque,"Rita Lee, Roberto De Carvalho",1982,ditadura,117,0.347,0.577,0.076,-0.9771
+302,Cachorro-Urubú,Raul Seixas,1973,ditadura,143,0.097,0.872,0.031,-0.7959
+303,Pequeno mapa do tempo,Belchior,1977,ditadura,309,0.356,0.598,0.046,-0.9988
+304,Barata Tonta,"Rita Lee, Roberto De Carvalho",1982,ditadura,208,0.123,0.616,0.26,0.9845
+305,Nada Será Como Antes,"Milton Nascimento, Beto Guedes",1972,ditadura,170,0.0,0.866,0.134,0.9708
+306,Com a boca no mundo,Ney Matogrosso,1977,ditadura,106,0.23,0.643,0.127,-0.9131
+307,Yo No Creo Pero,Rita Lee,1974,ditadura,117,0.084,0.916,0.0,-0.8442
+308,Três Caravelas Las Tres Carabelas,"Gilberto Gil, Caetano Veloso",1968,ditadura,163,0.023,0.821,0.156,0.9701
+309,SOS,Raul Seixas,1974,ditadura,191,0.134,0.759,0.107,-0.8705
+310,A Palo Seco,Belchior,1976,ditadura,115,0.205,0.676,0.12,-0.9042
+311,Agnus Sei,Elis Regina,1973,ditadura,143,0.146,0.743,0.111,-0.2828
+312,Avôhai,Zé Ramalho,1978,ditadura,244,0.115,0.828,0.056,-0.9489
+313,Mulheres de Atenas,Ney Matogrosso,1976,ditadura,219,0.114,0.778,0.108,-0.5296
+314,Novo Aeon,Raul Seixas,1975,ditadura,200,0.115,0.755,0.129,0.4588
+315,Vou Festejar,Beth Carvalho,1978,ditadura,44,0.31,0.608,0.082,-0.9118
+316,Domingo no Parque,Gilberto Gil,1968,ditadura,308,0.09,0.837,0.072,-0.3786
+317,Comportamento Geral,Gonzaguinha,1973,ditadura,180,0.035,0.629,0.336,0.9905
+318,Curso Intensivo de Boas Maneiras,"Tom Zé, Os Versateis",1968,ditadura,158,0.074,0.886,0.04,-0.6199
+319,Mestre Jonas,"Sa, Rodrix & Guarabyra",1973,ditadura,176,0.117,0.772,0.111,-0.2315
+320,O Quereres,Caetano Veloso,1985,ditadura,336,0.139,0.716,0.145,-0.2936
+321,Quem Tem Medo De Brincar De Amor,Os Mutantes,1970,ditadura,278,0.116,0.682,0.202,0.9912
+322,Dor medonha,Ney Matogrosso,1978,ditadura,121,0.168,0.672,0.161,0.0
+323,Um Gosto De Sol,Milton Nascimento,1972,ditadura,71,0.0,0.868,0.132,0.8555
+324,Até O Fim,Chico Buarque,1978,ditadura,204,0.168,0.747,0.085,-0.9464
+325,Deixe Entrar Um Pouco DÁgua No Quintal,Os Mutantes,1974,ditadura,180,0.2,0.714,0.086,-0.9509
+326,Hoje É Dia De El-Rey,Milton Nascimento,1973,ditadura,251,0.252,0.558,0.191,-0.95
+327,Usina de prata,Ney Matogrosso,1976,ditadura,196,0.187,0.697,0.115,-0.9451
+328,Pé De Meia,Rita Lee,1974,ditadura,66,0.092,0.867,0.041,-0.2263
+329,Mulher barriguda,Secos & Molhados,1973,ditadura,62,0.126,0.874,0.0,-0.8095
+330,Balada Do Amigo,Os Mutantes,1974,ditadura,78,0.079,0.863,0.058,-0.4215
+331,Apaga O Fogo Mané,Adoniran Barbosa,1974,ditadura,246,0.211,0.772,0.017,-0.9914
+332,Homenagem Ao Malandro,Chico Buarque,1978,ditadura,184,0.119,0.881,0.0,-0.9622
+333,Encontro,Evinha,1971,ditadura,59,0.153,0.717,0.131,-0.34
+334,Rua Augusta,Os Mutantes,1972,ditadura,237,0.219,0.781,0.0,-0.9929
+335,Detalhes,Roberto Carlos,1971,ditadura,266,0.146,0.686,0.168,0.872
+336,As Minas Do Rei Salomão,Raul Seixas,1973,ditadura,208,0.102,0.766,0.132,0.5562
+337,Ao Que Vai Nascer,Milton Nascimento,1972,ditadura,189,0.101,0.841,0.058,-0.7351
+338,O Futuro Me Absolve,"Rita Lee, Roberto De Carvalho",1978,ditadura,229,0.088,0.865,0.047,-0.8614
+339,Só Pra Variar,Raul Seixas,1980,ditadura,149,0.216,0.729,0.055,-0.9686
+340,Canto Das Três Raças,Clara Nunes,1976,ditadura,304,0.218,0.718,0.064,-0.9945
+341,Virgínia,Os Mutantes,1971,ditadura,173,0.032,0.849,0.119,0.9485
+342,Banho De Espuma,"Rita Lee, Roberto De Carvalho",1981,ditadura,235,0.195,0.671,0.134,-0.9036
+343,Miss Brasil 2000,"Rita Lee, Roberto De Carvalho",1978,ditadura,174,0.036,0.869,0.095,0.8529
+344,Pablo,"Milton Nascimento, Nico",1973,ditadura,71,0.114,0.886,0.0,-0.802
+345,Trapaça,Ney Matogrosso,1978,ditadura,109,0.055,0.765,0.18,0.9371
+346,Patrulha Noturna,Os Paralamas Do Sucesso,1983,ditadura,231,0.152,0.685,0.163,0.5859
+347,Rio de Janeiro,Ney Matogrosso,1980,ditadura,68,0.042,0.832,0.126,0.7089
+348,Tempo Nublado,Rita Lee,1970,ditadura,94,0.046,0.705,0.248,0.9711
+349,Minha Historia Gesubambino,Chico Buarque,1971,ditadura,239,0.104,0.809,0.087,-0.3071
+350,Arrombou A Festa Número 2,"Rita Lee, Roberto De Carvalho",1979,ditadura,275,0.167,0.617,0.216,0.9684
+351,Não Chore Mais,Gilberto Gil,1979,ditadura,160,0.193,0.698,0.109,-0.9432
+352,Não Existe Pecado Ao Sul Do Equador,Chico Buarque,1973,ditadura,132,0.249,0.696,0.055,-0.9747
+353,América do Sul,Ney Matogrosso,1975,ditadura,52,0.0,0.643,0.357,0.9674
+354,Luz Del Fuego,Rita Lee,1975,ditadura,130,0.147,0.748,0.106,-0.7067
+355,Conversa Pra Boi Dormir,Raul Seixas,1980,ditadura,187,0.137,0.756,0.107,-0.5815
+356,Eclipse Do Cometa,Rita Lee,1974,ditadura,116,0.16,0.764,0.076,-0.8802
+357,Jardim Elétrico,Os Mutantes,1971,ditadura,30,0.079,0.793,0.128,0.1531
+358,Vamos Tratar Da Saúde,Rita Lee,1972,ditadura,166,0.069,0.599,0.332,0.9957
+359,Cordao,Chico Buarque,1971,ditadura,133,0.118,0.803,0.08,-0.5267
+360,Corpo em Chamas,Ave Sangria,1974,ditadura,207,0.164,0.725,0.111,-0.8734
+361,Jesus Cristo,Roberto Carlos,1970,ditadura,273,0.028,0.85,0.121,0.9792
+362,Nem Luxo Nem Lixo,"Rita Lee, Roberto De Carvalho",1980,ditadura,181,0.129,0.666,0.205,0.9541
+363,Desanuviar,Os Mutantes,1974,ditadura,132,0.093,0.859,0.048,-0.5574
+364,Refazenda,Gilberto Gil,1975,ditadura,217,0.044,0.869,0.087,0.8807
+365,Lança Perfume,"Rita Lee, Roberto De Carvalho",1980,ditadura,277,0.076,0.683,0.241,0.9958
+366,Não Vá Se Perder Por Aí,Os Mutantes,1969,ditadura,249,0.341,0.526,0.134,-0.9971
+367,Vai Trabalhar Vagabundo,Chico Buarque,1976,ditadura,215,0.162,0.709,0.129,-0.4351
+368,Dentadura Postiça,Raul Seixas,1973,ditadura,244,0.109,0.849,0.042,-0.9524
+369,Amor Branco E Preto,Rita Lee,1972,ditadura,75,0.037,0.437,0.526,0.997
+370,Coração aprisionado,Ney Matogrosso,1980,ditadura,94,0.301,0.402,0.297,0.7579
+371,Se Não Souber Dizer,Bezerra Da Silva,1976,ditadura,328,0.141,0.793,0.066,-0.9607
+372,Upa Neguinho,Elis Regina,1966,ditadura,107,0.02,0.877,0.103,0.8647
+373,Como Vovó Já Dizia Óculos Escuros,Raul Seixas,1974,ditadura,342,0.053,0.905,0.042,-0.6808
+374,Vapor Barato,Gal Costa,1971,ditadura,122,0.163,0.725,0.112,-0.8107
+375,Hotel Das Estrelas,Gal Costa,1971,ditadura,189,0.112,0.83,0.058,-0.899
+376,Construção,Chico Buarque,1971,ditadura,396,0.088,0.834,0.078,-0.6249
+377,Geléia Geral,Gilberto Gil,1968,ditadura,407,0.051,0.844,0.105,0.9633
+378,Desafinado,Ney Matogrosso,1977,ditadura,164,0.077,0.687,0.236,0.9821
+379,Olha O Futuro,Evinha,1971,ditadura,220,0.145,0.734,0.121,-0.3736
+380,Tinindo Trincando,Novos Baianos,1972,ditadura,256,0.166,0.834,0.0,-0.9889
+381,Sujeito De Sorte,Belchior,1976,ditadura,288,0.174,0.783,0.043,-0.9889
+382,Frou-Frou,"Rita Lee, Roberto De Carvalho",1982,ditadura,100,0.052,0.948,0.0,-0.5859
+383,No Tabuleiro Da Baiana,"Gal Costa, Caetano Veloso",1980,ditadura,89,0.0,0.726,0.274,0.9789
+384,Atlântida,"Rita Lee, Roberto De Carvalho",1981,ditadura,173,0.051,0.883,0.066,0.555
+385,Acende O Candieiro,"Adoniran Barbosa, Nosso Samba",1974,ditadura,101,0.176,0.824,0.0,-0.9354
+386,Tempo No Tempo,Os Mutantes,1968,ditadura,143,0.19,0.753,0.057,-0.9331
+387,E Vamos À Luta,Gonzaguinha,1980,ditadura,359,0.188,0.752,0.061,-0.9884
+388,São São Paulo,Tom Zé,1973,ditadura,204,0.171,0.656,0.172,0.4939
+389,Gospel,Raul Seixas,1974,ditadura,254,0.131,0.757,0.111,-0.8006
+390,Senhor cidadão,Tom Zé,1972,ditadura,238,0.107,0.854,0.039,-0.9542
+391,O Sal Da Terra,Beto Guedes,1981,ditadura,168,0.081,0.628,0.291,0.9929
+392,Sua Estupidez,Gal Costa,1971,ditadura,152,0.126,0.619,0.255,0.9691
+393,Its Very Nice Pra Xuxu,Os Mutantes,1971,ditadura,195,0.065,0.87,0.065,0.0258
+394,Eu Sou Egoísta,Raul Seixas,1975,ditadura,255,0.256,0.634,0.111,-0.9923
+395,Todo mundo explica,Raul Seixas,1978,ditadura,281,0.057,0.789,0.153,0.9846
+396,Fuga Nº II,Os Mutantes,1969,ditadura,176,0.048,0.927,0.025,-0.5994
+397,A Banda,Chico Buarque,1966,ditadura,248,0.078,0.719,0.203,0.99
+398,Top Top,Os Mutantes,1971,ditadura,138,0.078,0.832,0.09,0.2023
+399,Saídas E Bandeiras Nº 1,"Milton Nascimento, Beto Guedes",1972,ditadura,61,0.093,0.907,0.0,-0.4836
+400,Shangrila,"Rita Lee, Roberto De Carvalho",1980,ditadura,52,0.111,0.754,0.135,0.0772
+401,Corista De Rock,Rita Lee,1976,ditadura,169,0.113,0.819,0.068,-0.7803
+402,Pequeno perfil de um cidadão comum,Belchior,1979,ditadura,193,0.12,0.774,0.106,-0.1901
+403,Angélica,Chico Buarque,1981,ditadura,97,0.102,0.898,0.0,-0.8299
+404,Cartão Postal,Evinha,1971,ditadura,111,0.08,0.652,0.269,0.9731
+405,Calice,Chico Buarque,1978,ditadura,364,0.092,0.871,0.037,-0.9491
+406,Desculpe,Os Mutantes,1970,ditadura,59,0.03,0.371,0.599,0.9966
+407,Seu tipo,Ney Matogrosso,1978,ditadura,171,0.068,0.782,0.149,0.9559
+408,As Aventuras De Raul Seixas Na Cidade De Thor,Raul Seixas,1974,ditadura,314,0.108,0.832,0.059,-0.9042
+409,Posso Perder Minha Mulher,Os Mutantes,1972,ditadura,386,0.089,0.911,0.0,-0.9799
+410,Algo Mais,Os Mutantes,1969,ditadura,89,0.109,0.859,0.032,-0.5522
+411,Panis Et Circenses,Os Mutantes,1968,ditadura,213,0.083,0.826,0.091,0.4606
+412,Apenas Um Rapaz Latino-Americano,Belchior,1976,ditadura,390,0.147,0.714,0.138,-0.2692
+413,Tigresa,Ney Matogrosso,1977,ditadura,180,0.1,0.768,0.133,0.7184
+414,Anarkilópolis Cowboy Fora da Lei Nº 2,Raul Seixas,1984,ditadura,373,0.116,0.71,0.174,0.9847
+415,Proteção As Borboletas,Benito Di Paula,1977,ditadura,77,0.128,0.69,0.183,0.7003
+416,Tira As Mãos De Mim,Chico Buarque,1973,ditadura,66,0.144,0.856,0.0,-0.872
+417,Coubanakan,Ney Matogrosso,1975,ditadura,68,0.0,0.902,0.098,0.6858
+418,Hulla-Hulla,Rita Lee,1970,ditadura,171,0.008,0.867,0.125,0.9587
+419,Deus E O Diabo,Caetano Veloso,1977,ditadura,269,0.181,0.719,0.101,-0.9565
+420,Lindonéia,Nara Leão,1968,ditadura,122,0.159,0.712,0.129,0.4215
+421,Baby,Os Mutantes,1968,ditadura,137,0.061,0.775,0.163,0.9118
+422,Balada da arrasada,Ney Matogrosso,1980,ditadura,122,0.145,0.692,0.163,0.1308
+423,Profissão de Ladrão,Tom Zé,1968,ditadura,260,0.256,0.666,0.078,-0.9949
+424,Fala,Secos & Molhados,1973,ditadura,63,0.099,0.87,0.031,-0.5423
+425,Meu Refrigerador Não Funciona,Os Mutantes,1970,ditadura,222,0.202,0.798,0.0,-0.9884
+426,Esse Tal De Roque Enrow,Rita Lee,1975,ditadura,216,0.098,0.877,0.025,-0.9299
+427,Teimosia,Rita Lee,1972,ditadura,99,0.307,0.485,0.208,-0.91
+428,Trem Das Onze,Adoniran Barbosa,1974,ditadura,152,0.221,0.671,0.108,-0.9584
+429,Tudo Bem,Os Mutantes,1974,ditadura,100,0.071,0.747,0.182,0.8225
+430,Ana de Amsterdam,Chico Buarque,1972,ditadura,157,0.044,0.924,0.032,-0.4588
+431,Preta Pretinha,Novos Baianos,1972,ditadura,476,0.124,0.821,0.055,-0.9814
+432,Eu Também Vou Reclamar,Raul Seixas,1976,ditadura,351,0.159,0.793,0.048,-0.9909
+433,Tropicalia,"Gilberto Gil, Caetano Veloso",1968,ditadura,266,0.105,0.718,0.177,0.9729
+434,Sem Cerimônia,"Rita Lee, Roberto De Carvalho",1978,ditadura,172,0.163,0.708,0.13,-0.7669
+435,Elvira Paga,Rita Lee,1979,ditadura,146,0.057,0.866,0.077,0.4215
+436,Na hora do almoço,Belchior,1974,ditadura,148,0.206,0.765,0.029,-0.9794
+437,Hey Boy,Os Mutantes,1970,ditadura,135,0.072,0.853,0.075,0.1027
+438,Al Capone,Raul Seixas,1973,ditadura,193,0.151,0.796,0.053,-0.9402
+439,Partido Alto,MPB4,1972,ditadura,486,0.201,0.652,0.148,-0.9872
+440,Ponteio,Edu Lobo,1967,ditadura,395,0.238,0.729,0.033,-0.9985
+441,Corsário,Ney Matogrosso,1975,ditadura,111,0.172,0.803,0.025,-0.9481
+442,João Ninguém,"Rita Lee, Roberto De Carvalho",1980,ditadura,156,0.091,0.802,0.108,0.1984
+443,Bodas,Ney Matogrosso,1975,ditadura,138,0.201,0.662,0.136,-0.9001
+444,Soy Latino Americano,Ze Rodrix,1976,ditadura,259,0.255,0.699,0.047,-0.9926
+445,Rosa de Hiroshima,Secos & Molhados,1973,ditadura,57,0.056,0.944,0.0,-0.4753
+446,Os Povos,Milton Nascimento,1972,ditadura,147,0.108,0.8,0.092,-0.3578
+447,Abrigo De Vagabundo,Adoniran Barbosa,1974,ditadura,181,0.075,0.716,0.209,0.9888
+448,Canção da América,Elis Regina,1980,ditadura,135,0.051,0.765,0.185,0.952
+449,Um Girassol Da Cor Do Seu Cabelo,Lô Borges,1972,ditadura,159,0.078,0.753,0.17,0.8765
+450,Coração Vagabundo,Gal Costa,1971,ditadura,67,0.11,0.708,0.181,0.4939
+451,Falsa Baiana,Gal Costa,1971,ditadura,87,0.125,0.832,0.043,-0.2714
+452,Moleque Maravilhoso,Raul Seixas,1974,ditadura,111,0.158,0.736,0.106,-0.6369
+453,Cotidiano,Chico Buarque,1971,ditadura,323,0.045,0.911,0.044,-0.0552
+454,Só De Você,"Rita Lee, Roberto De Carvalho",1982,ditadura,70,0.0,0.734,0.266,0.9489
+455,Take Me Back To Piauí,Juca Chaves,1972,ditadura,183,0.113,0.811,0.075,-0.8305
+456,Vai Passar,Chico Buarque,1984,ditadura,162,0.083,0.793,0.124,0.7845
+457,Cidadão,Zé Geraldo,1979,ditadura,274,0.201,0.748,0.051,-0.9918
+458,Assim assado,Secos & Molhados,1973,ditadura,111,0.082,0.667,0.251,0.9628
+459,As ilhas,Ney Matogrosso,1975,ditadura,142,0.148,0.798,0.053,-0.8689
+460,Todo Mundo Pastou II,Os Mutantes,1972,ditadura,208,0.0,0.867,0.133,0.9854
+461,Retrato marrom,Ney Matogrosso,1977,ditadura,126,0.124,0.661,0.215,0.9001
+462,Bota A Mão Nas Cadeiras,Gal Costa,1971,ditadura,77,0.022,0.796,0.183,0.899
+463,Agora É Moda,"Rita Lee, Roberto De Carvalho",1978,ditadura,307,0.353,0.604,0.043,-0.9988
+464,Ouro De Tolo,Raul Seixas,1973,ditadura,325,0.127,0.717,0.156,0.664
+465,Bom Conselho,Chico Buarque,1972,ditadura,82,0.188,0.729,0.083,-0.8271
+466,Calma,Rita Lee,1970,ditadura,160,0.146,0.656,0.198,0.8442
+467,El Justiceiro,Os Mutantes,1971,ditadura,235,0.059,0.916,0.025,-0.8463
+468,O Astronauta,Roberto Carlos,1970,ditadura,237,0.169,0.766,0.065,-0.8621
+469,Posso Contar Comigo,Rita Lee,1976,ditadura,309,0.107,0.751,0.142,0.9531
+470,Medo de avião,Belchior,1979,ditadura,111,0.112,0.636,0.252,0.9571
+471,Mora Na Filosofia,Caetano Veloso,1972,ditadura,222,0.233,0.531,0.235,0.7639
+472,Tanto Mar,Chico Buarque,1978,ditadura,61,0.082,0.745,0.173,0.6124
+473,Como 2 E 2,Gal Costa,1971,ditadura,210,0.187,0.519,0.295,0.9865
+474,Nuvem Cigana,Milton Nascimento,1972,ditadura,153,0.186,0.576,0.238,0.1027
+475,Vote Em Mim,"Rita Lee, Roberto De Carvalho",1982,ditadura,258,0.064,0.577,0.359,0.9985
+476,Pedra de rio,Ney Matogrosso,1975,ditadura,145,0.148,0.724,0.128,-0.6249
+477,Pra não morrer de tristeza,Ney Matogrosso,1976,ditadura,176,0.26,0.66,0.079,-0.9854
+478,A Menina Dança,Novos Baianos,1972,ditadura,255,0.037,0.875,0.088,0.9136
+479,Sujeito estranho,Ney Matogrosso,1980,ditadura,83,0.102,0.832,0.065,-0.2732
+480,Onze E Quinze,Evinha,1971,ditadura,81,0.237,0.691,0.072,-0.9287
+481,Não Se Esqueça De Mim,Gal Costa,1971,ditadura,83,0.139,0.8,0.061,-0.6249
+482,Viagem Ao Fundo De Mim,Rita Lee,1970,ditadura,104,0.0,0.885,0.115,0.891
+483,Eu E Meu Gato,"Rita Lee, Roberto De Carvalho",1978,ditadura,108,0.097,0.812,0.091,0.1009
+484,Bandido corazón,Ney Matogrosso,1976,ditadura,200,0.649,0.32,0.031,-0.9997
+485,Chega Mais,Rita Lee,1979,ditadura,177,0.098,0.804,0.097,-0.6369
+486,Disco Voador,"Rita Lee, Roberto De Carvalho",1978,ditadura,113,0.128,0.783,0.088,-0.3673
+487,Não,Secos & Molhados,1973,ditadura,110,0.216,0.623,0.161,-0.5859
+488,Besta é Tu,Novos Baianos,1972,ditadura,492,0.176,0.782,0.042,-0.9936
+489,Galos,Belchior,1978,ditadura,285,0.159,0.69,0.151,0.3612
+490,Qualquer Coisa,Caetano Veloso,1975,ditadura,203,0.106,0.815,0.079,-0.7003
+491,Sinal Fechado,Paulinho Da Viola,1969,ditadura,184,0.127,0.713,0.159,0.6283
+492,Fado Tropical,Chico Buarque,1973,ditadura,281,0.132,0.699,0.169,0.9518
+493,Sociedade Alternativa,Raul Seixas,1974,ditadura,224,0.015,0.656,0.329,0.9963
+494,A Geração da Luz,Raul Seixas,1984,ditadura,186,0.092,0.781,0.127,0.7814
+495,Mistério do Planeta,Novos Baianos,1972,ditadura,302,0.042,0.868,0.089,0.8774
+496,Anunciação - Sessions,Mariana Nolasco,2020,outros,239,0.056,0.944,0.0,-0.9081
+497,Palavras Ao Vento,Cássia Eller,1999,outros,157,0.119,0.695,0.185,0.9136
+498,Chão de Giz,Zé Ramalho,1997,outros,169,0.092,0.856,0.052,-0.7935
+499,Velha Infancia - 2004 Digital Remaster;,Tribalistas,2002,outros,303,0.038,0.631,0.331,0.9981
+500,"Como Nossos Pais - Live At Credicard Hall, São Paulo / 2012",Maria Rita,2012,outros,322,0.159,0.702,0.139,-0.9161
+501,Eu Te Devoro - Ao Vivo,Djavan,2011,outros,248,0.12,0.754,0.126,-0.0772
+502,Algo Me Diz,Balara,2026,outros,296,0.103,0.802,0.095,-0.3437
+503,Epitáfio,Titãs,2001,outros,135,0.15,0.679,0.171,0.7351
+504,Boa Sorte / Good Luck (feat. Ben Harper),Vanessa Da Mata,2007,outros,281,0.076,0.796,0.128,0.8782
+505,Garota de Ipanema,Julia Smith,2023,outros,163,0.083,0.652,0.264,0.9896
+506,Dona - Ao Vivo,Roupa Nova,2004,outros,195,0.117,0.745,0.138,0.5423
+507,Um Certo Alguém,Lulu Santos,2013,outros,108,0.136,0.641,0.223,0.905
+508,Amor É Amor - Acústico,Suhai,2022,outros,162,0.068,0.589,0.343,0.9948
+509,Oceano,Djavan,1989,outros,184,0.124,0.684,0.191,0.9218
+510,Monalisa,Jorge Vercillo,2021,outros,168,0.065,0.656,0.279,0.9895
+511,Sozinha,Patrícia Diegues,2023,outros,160,0.092,0.657,0.25,0.9755
+512,Amado,Vanessa Da Mata,2007,outros,183,0.049,0.624,0.327,0.9963
+513,Ela Une Todas As Coisas,Jorge Vercillo,2020,outros,188,0.094,0.874,0.032,-0.7717
+514,Mais Além,Balara,2025,outros,270,0.205,0.644,0.15,-0.9127
+515,Telegrama,MENSANA,2024,outros,498,0.045,0.862,0.093,0.9806
+516,Pais E Filhos,Legião Urbana,1989,outros,221,0.117,0.726,0.156,0.6848
+517,Ainda Bem,Marisa Monte,2011,outros,238,0.035,0.757,0.208,0.9901
+518,Como Eu Quero - Ao Vivo,Kid Abelha,2012,outros,302,0.131,0.657,0.211,0.9241
+519,Lanterna Dos Afogados,Os Paralamas Do Sucesso,1990,outros,121,0.098,0.845,0.057,-0.7964
+520,Segredos,Frejat,2001,outros,180,0.082,0.712,0.205,0.984
+521,Sina (Ao Vivo),Djavan,1999,outros,237,0.099,0.656,0.245,0.9882
+522,Só Hoje,Jota Quest,2002,outros,121,0.063,0.726,0.211,0.9531
+523,Encostar na Tua,Ana Carolina,2003,outros,240,0.169,0.782,0.049,-0.982
+524,Depois,Marisa Monte,2011,outros,142,0.098,0.661,0.241,0.9793
+525,Infinita Highway - Ao Vivo,Engenheiros Do Hawaii,2004,outros,541,0.152,0.785,0.063,-0.9941
+526,Garganta,Ana Carolina,1999,outros,264,0.075,0.83,0.095,0.8118
+527,Eduardo E Mônica,Legião Urbana,1986,outros,448,0.073,0.844,0.084,0.7013
+528,Não Me Deixe Só,Vanessa Da Mata,2003,outros,237,0.246,0.617,0.138,-0.9769
+529,Que Nem Maré - Ao Vivo No Rio De Janeiro / 2006,Jorge Vercillo,2006,outros,196,0.031,0.742,0.227,0.9908
+530,Catedral,Zélia Duncan,1994,outros,152,0.095,0.736,0.169,0.9319
+531,"Amor I Love You / Citação: Trecho Da Obra Intitulada ""Primo Basilio"" De Eça De Queiroz Declamado Por Arnaldo Antunes",Marisa Monte,2000,outros,278,0.0,0.581,0.419,0.9993
+532,Coisas Que Eu Sei,Danni Carlos,2008,outros,271,0.11,0.86,0.03,-0.9648
+533,Esquadros,Adriana Calcanhotto,1992,outros,258,0.096,0.794,0.11,0.8642
+534,Nada Sei (Apnéia) - Ao Vivo,Kid Abelha,2012,outros,138,0.061,0.926,0.013,-0.7717
+535,Final Feliz,Jorge Vercillo,2021,outros,204,0.181,0.504,0.315,0.9933
+536,Beija Eu,Marisa Monte,1991,outros,150,0.0,0.882,0.118,0.9393
+537,Palpite,Vanessa Rangel,2001,outros,207,0.175,0.522,0.303,0.9842
+538,Por você,Barão Vermelho,1990,outros,190,0.101,0.63,0.269,0.9783
+539,Era Um Garoto Que Como Eu Amava Os Beatles E Os Rollings Stones (C'Era Un Ragazzo Che Come Me Amava I Beatles E I Rolling Stones) - Ao Vivo,Engenheiros Do Hawaii,2004,outros,201,0.13,0.76,0.11,-0.6757
+540,"Ai, Ai, Ai...",Vanessa Da Mata,2004,outros,265,0.104,0.691,0.204,0.9818
+541,É Você - 2004 Digital Remaster;,Tribalistas,2002,outros,92,0.082,0.827,0.091,-0.0258
+542,Encontros e despedidas,Maria Rita,2003,outros,247,0.035,0.876,0.089,0.7579
+543,Só Você,Fábio Jr.,1997,outros,166,0.064,0.746,0.191,0.961
+544,Borbulhas de Amor (Tenho um Coração) [Borbujas de Amor],Fagner,1991,outros,234,0.147,0.658,0.195,0.9607
+545,Mais Uma Vez,Renato Russo,2003,outros,210,0.127,0.748,0.125,-0.3612
+546,Sinônimos (Ao Vivo),Zé Ramalho,2005,outros,176,0.196,0.575,0.229,0.9308
+547,Linda Demais - Ao Vivo,Roupa Nova,2004,outros,224,0.031,0.63,0.339,0.9975
+548,Por Onde Andei,Julia Smith,2024,outros,308,0.108,0.737,0.154,0.9491
+549,Anunciação,Alceu Valença,1998,outros,269,0.05,0.95,0.0,-0.9081
+550,Alma Gêmea,Fábio Jr.,1994,outros,123,0.073,0.664,0.263,0.9678
+551,Samba de Verão,Lisa Ono,2005,outros,104,0.024,0.758,0.218,0.9702
+552,Pra Ser Sincero,Engenheiros Do Hawaii,1990,outros,173,0.227,0.512,0.261,0.7391
+553,Deslizes,Fagner,1987,outros,199,0.098,0.711,0.191,0.9565
+554,Vamos Fugir,Skank,2004,outros,224,0.032,0.83,0.137,0.9702
+555,De Janeiro a Janeiro,Roberta Campos,2009,outros,183,0.114,0.73,0.156,0.8689
+556,A noite,Tiê,2014,outros,260,0.156,0.781,0.063,-0.9607
+557,Por Mais,Thathi,2022,outros,147,0.088,0.8,0.112,0.8225
+558,Amor e Sexo,Rita Lee,2003,outros,162,0.033,0.414,0.553,0.9989
+559,Minha Felicidade,Roberta Campos,2015,outros,224,0.0,0.677,0.323,0.9978
+560,Leãozinho,Roberta Campos,2017,outros,139,0.012,0.861,0.127,0.926
+561,La Belle De Jour,Alceu Valença,1992,outros,331,0.0,0.898,0.102,0.9868
+562,Eu Sei,Papas Da Língua,2006,outros,123,0.073,0.699,0.228,0.959
+563,Pra Dizer Adeus - Ao Vivo,Titãs,1997,outros,189,0.177,0.76,0.063,-0.975
+564,Deus e Eu No Sertão,Renato Teixeira,2015,outros,108,0.117,0.685,0.197,0.8199
+565,O Segundo Sol,Cássia Eller,1999,outros,269,0.162,0.763,0.075,-0.9638
+566,O Astronauta de Mármore (Starman),Nenhum De Nós,1987,outros,257,0.28,0.631,0.089,-0.995
+567,Devolva-me - Ao Vivo,Adriana Calcanhotto,2000,outros,79,0.117,0.651,0.232,0.9209
+568,Aonde Quer Que Eu Vá,Os Paralamas Do Sucesso,2000,outros,126,0.074,0.649,0.276,0.9664
+569,Quem de nós Dois (La Mia Storia Tra Le Dita),Ana Carolina,2001,outros,333,0.164,0.75,0.086,-0.9706
+570,Enquanto Houver Sol,Titãs,2003,outros,114,0.167,0.645,0.187,0.5859
+571,Já Sei Namorar,Tribalistas,2002,outros,260,0.086,0.775,0.14,0.9231
+572,Ai Que Saudade D'Ocê,Elba Ramalho,1997,outros,215,0.171,0.665,0.165,0.7359
+573,Garotos II - O Outro Lado,Leoni,1993,outros,234,0.108,0.829,0.063,-0.7759
+574,Apenas Mais uma de Amor,Lulu Santos,2000,outros,168,0.197,0.641,0.163,-0.4033
+575,À Primeira Vista,Chico César,1995,outros,209,0.105,0.841,0.054,-0.8885
+576,"Romaria - Live At Credicard Hall, São Paulo / 2012",Maria Rita,2012,outros,254,0.123,0.762,0.115,0.0
+577,Nem um Dia (Ao Vivo),Djavan,1999,outros,112,0.062,0.701,0.237,0.9607
+578,Tempos Modernos,Lulu Santos,2000,outros,190,0.073,0.595,0.332,0.9958
+579,Faz Parte Do Meu Show,Cazuza,1988,outros,172,0.07,0.63,0.301,0.995
+580,A Cruz E A Espada,Paulo Ricardo,1996,outros,169,0.04,0.733,0.227,0.9808
+581,Casinha Branca,Marina Aquino,2026,outros,95,0.068,0.851,0.081,0.0781
+582,Onde Deus Possa Me Ouvir,Ariane Villa Lobos,2019,outros,213,0.163,0.652,0.184,0.8943
+583,Quase Sem Querer,Legião Urbana,1986,outros,205,0.132,0.753,0.115,-0.1921
+584,Azul Da Cor Do Mar,Ivete Sangalo,2015,outros,94,0.141,0.859,0.0,-0.9169
+585,"Maria, Maria",Ellen Oléria,2013,outros,132,0.102,0.708,0.189,0.9259
+586,Tocando Em Frente,Almir Sater,2015,outros,103,0.085,0.887,0.028,-0.6124
+587,Primavera (Vai Chuva),Criolo,2015,outros,99,0.0,0.742,0.258,0.9821
+588,Samba De Verão,Caetano Veloso,2000,outros,104,0.04,0.725,0.236,0.9728
+589,Maresia - Ao Vivo,Adriana Calcanhotto,2000,outros,246,0.184,0.632,0.184,0.7269
+590,Dia Branco (Ao Vivo),Elba Ramalho,2006,outros,146,0.028,0.763,0.209,0.9808
+591,Águas De Março,Elis Regina,1990,outros,451,0.171,0.766,0.063,-0.9894
+592,Deus Me Proteja - Ao Vivo | Bônus Track,Chico César,2018,outros,266,0.223,0.462,0.315,0.9818
+593,Os Cegos do Castelo - Ao Vivo,Titãs,1997,outros,276,0.14,0.735,0.125,-0.7351
+594,Flor De Lis,Melim,2021,outros,264,0.163,0.643,0.195,0.89
+595,Por que não eu? - Acústico,Kid Abelha,1994,outros,237,0.171,0.791,0.038,-0.9874
+596,Tarde em itapuã,Toquinho,2015,outros,200,0.041,0.798,0.161,0.9803
+597,Dona Cila,Maria Gadú,2009,outros,179,0.074,0.764,0.162,0.9524
+598,Você É Linda - Ao Vivo,Caetano Veloso,2012,outros,304,0.052,0.502,0.445,0.9993
+599,Proibida Pra Mim (Grazon),Zeca Baleiro,2000,outros,244,0.198,0.509,0.294,0.9911
+600,Saigon,Emílio Santiago,1998,outros,216,0.07,0.704,0.225,0.9889
+601,Uma Brasileira,Os Paralamas Do Sucesso,1995,outros,69,0.0,1.0,0.0,0.0
+602,Vilarejo,Marisa Monte,2006,outros,262,0.024,0.797,0.179,0.9897
+603,Certas Coisas,Lulu Santos,2000,outros,134,0.194,0.687,0.119,-0.81
+604,Se Fosse Tão Fácil,MAR ABERTO,2025,outros,339,0.214,0.654,0.132,-0.9801
+605,Sujeito de Sorte,Anima Mea,2021,outros,187,0.175,0.748,0.077,-0.9559
+606,Samurai,Melim,2021,outros,162,0.187,0.532,0.281,0.9751
+607,Há Tempos,Legião Urbana,1989,outros,167,0.242,0.468,0.29,0.9184
+608,Feedback Song For A Dying Friend,Legião Urbana,1989,outros,130,0.0,1.0,0.0,0.0
+609,Quando O Sol Bater Na Janela Do Teu Quarto,Legião Urbana,1989,outros,118,0.176,0.71,0.114,-0.8693
+610,Eu Era Um Lobisomem Juvenil,Legião Urbana,1989,outros,320,0.131,0.728,0.141,0.6631
+611,1965 (Duas Tribos),Legião Urbana,1989,outros,193,0.136,0.704,0.16,0.466
+612,Monte Castelo,Legião Urbana,1989,outros,203,0.138,0.592,0.27,0.9835
+613,Mauricio,Legião Urbana,1989,outros,129,0.109,0.743,0.149,0.6915
+614,Meninos E Meninas,Legião Urbana,1989,outros,227,0.162,0.627,0.211,0.936
+615,Sete Cidades,Legião Urbana,1989,outros,114,0.217,0.724,0.06,-0.948
+616,Se Fiquei Esperando Meu Amor Passar,Legião Urbana,1989,outros,178,0.143,0.637,0.22,0.9628
+617,Caleidoscópio,Os Paralamas Do Sucesso,1990,outros,230,0.039,0.899,0.062,0.8388
+618,Óculos,Os Paralamas Do Sucesso,1990,outros,181,0.225,0.603,0.171,-0.9485
+619,Cinema Mudo,Os Paralamas Do Sucesso,1990,outros,256,0.094,0.749,0.158,0.8718
+620,Alagados,Os Paralamas Do Sucesso,1990,outros,347,0.118,0.702,0.18,0.9719
+621,Melô Do Marinheiro,Os Paralamas Do Sucesso,1990,outros,339,0.134,0.813,0.053,-0.9848
+622,Vital E Sua Moto - Versão 90,Os Paralamas Do Sucesso,1990,outros,216,0.095,0.614,0.291,0.9959
+623,O Beco,Os Paralamas Do Sucesso,1990,outros,96,0.28,0.62,0.1,-0.963
+624,Meu Erro,Os Paralamas Do Sucesso,1990,outros,219,0.281,0.633,0.086,-0.9914
+625,Perplexo,Os Paralamas Do Sucesso,1990,outros,129,0.128,0.798,0.074,-0.3919
+626,Me Liga,Os Paralamas Do Sucesso,1990,outros,185,0.117,0.735,0.148,0.6428
+627,Quase Um Segundo,Os Paralamas Do Sucesso,1990,outros,120,0.151,0.705,0.144,-0.4404
+628,Selvagem,Os Paralamas Do Sucesso,1990,outros,89,0.157,0.683,0.161,0.34
+629,Romance Ideal,Os Paralamas Do Sucesso,1990,outros,136,0.054,0.73,0.217,0.9678
+630,Será Que Vai Chover? - Live,Os Paralamas Do Sucesso,1990,outros,328,0.316,0.566,0.118,-0.9978
+631,Ska,Os Paralamas Do Sucesso,1990,outros,160,0.23,0.554,0.216,0.3695
+632,eu contra a noite - Ao Vivo,Kid Abelha,2002,outros,182,0.078,0.747,0.175,0.9531
+633,No Seu Lugar - Ao Vivo,Kid Abelha,2002,outros,140,0.061,0.743,0.197,0.9506
+634,Quero Te Encontrar - Ao Vivo,Kid Abelha,2002,outros,142,0.026,0.739,0.235,0.9823
+635,Maio - Ao Vivo,Kid Abelha,2002,outros,67,0.128,0.872,0.0,-0.8316
+636,Eu Só Penso Em Você - Ao Vivo,Kid Abelha,2002,outros,163,0.038,0.815,0.147,0.9313
+637,Grand' Hotel - Ao Vivo,Kid Abelha,2002,outros,184,0.128,0.67,0.201,0.9704
+638,Gilmarley Song - Ao Vivo,Kid Abelha,2002,outros,137,0.247,0.484,0.269,0.9022
+639,Os Outros - Ao Vivo,Kid Abelha,2002,outros,194,0.054,0.778,0.168,0.9711
+640,Amanhã É 23 - Ao Vivo,Kid Abelha,2002,outros,209,0.168,0.688,0.144,-0.7691
+641,Mudança De Comportamento - Ao Vivo,Kid Abelha,2002,outros,108,0.091,0.64,0.268,0.9595
+642,Eu Tive Um Sonho - Ao Vivo,Kid Abelha,2002,outros,172,0.197,0.803,0.0,-0.9801
+643,Meu Vício Agora - Ao Vivo,Kid Abelha,2002,outros,125,0.157,0.787,0.056,-0.8555
+644,Fixação - Ao Vivo,Kid Abelha,2002,outros,180,0.027,0.752,0.221,0.9912
+645,Te Amo Pra Sempre - Ao Vivo,Kid Abelha,2002,outros,258,0.037,0.888,0.076,0.9075
+646,Carpinteiro do universo,Marcelo Nova,1990,outros,189,0.139,0.852,0.008,-0.9511
+647,Tá na hora,Raul Seixas,1990,outros,232,0.07,0.873,0.057,-0.2523
+648,O dia em que a terra parou,Raul Seixas,1990,outros,455,0.177,0.798,0.025,-0.9947
+649,Mata virgem,Raul Seixas,1990,outros,169,0.093,0.713,0.194,0.967
+650,Rock'n roll,Marcelo Nova,1990,outros,302,0.131,0.806,0.063,-0.9601
+651,"Muita estrela, pouca constelação",Raul Seixas,1990,outros,324,0.159,0.782,0.059,-0.9868
+652,Por quem os sinos dobram,Raul Seixas,1990,outros,197,0.099,0.51,0.391,0.9956
+653,Requien para uma flor,Raul Seixas,1990,outros,73,0.09,0.816,0.094,0.0772
+654,Beradêro,Chico César,1995,outros,294,0.172,0.771,0.056,-0.9853
+655,Mama África,Chico César,1995,outros,269,0.022,0.901,0.077,0.9136
+656,Tambores,Chico César,1995,outros,132,0.055,0.877,0.069,0.4215
+657,Alma Não Tem Cor,Chico César,1995,outros,162,0.339,0.661,0.0,-0.9961
+658,Dúvida Cruel,Chico César,1995,outros,178,0.278,0.67,0.052,-0.9933
+659,A Prosa Impúrpura do Caicó,Chico César,1995,outros,168,0.12,0.735,0.145,-0.4344
+660,Saharienne,Chico César,1995,outros,116,0.098,0.771,0.131,0.5994
+661,Benazir,Chico César,1995,outros,142,0.428,0.56,0.012,-0.9956
+662,Mulher Eu Sei,Chico César,1995,outros,244,0.038,0.92,0.042,0.7003
+663,Clandestino,Chico César,1995,outros,200,0.037,0.843,0.12,0.9581
+664,Templo,Chico César,1995,outros,76,0.089,0.737,0.173,0.6705
+665,Paraíba,Chico César,1995,outros,166,0.144,0.659,0.197,0.7003
+666,Dança,Chico César,1995,outros,202,0.187,0.779,0.034,-0.9846
+667,Nato,Chico César,1995,outros,175,0.012,0.946,0.042,0.6249
+668,O Que Você Quer Saber de Verdade,Marisa Monte,2011,outros,150,0.236,0.595,0.169,-0.8957
+669,Descalço No Parque,Marisa Monte,2011,outros,95,0.137,0.517,0.346,0.9786
+670,Amar Alguém,Marisa Monte,2011,outros,162,0.111,0.714,0.175,0.7717
+671,O Que Se Quer,Marisa Monte,2011,outros,220,0.211,0.742,0.047,-0.9908
+672,Nada Tudo,Marisa Monte,2011,outros,221,0.065,0.849,0.086,0.7351
+673,"Verdade, Uma Ilusão",Marisa Monte,2011,outros,105,0.052,0.676,0.272,0.9783
+674,Lencinho Querido (El Panuelito),Marisa Monte,2011,outros,128,0.125,0.74,0.135,0.6705
+675,Aquela Velha Canção,Marisa Monte,2011,outros,274,0.114,0.561,0.325,0.9984
+676,Era Óbvio,Marisa Monte,2011,outros,201,0.091,0.876,0.033,-0.8519
+677,Hoje Eu Não Saio Não,Marisa Monte,2011,outros,242,0.488,0.48,0.032,-0.9989
+678,Seja Feliz,Marisa Monte,2011,outros,108,0.0,0.678,0.322,0.9887
+679,Bem Aqui,Marisa Monte,2011,outros,91,0.0,0.812,0.188,0.9419
+680,All Star,Cássia Eller,2002,outros,224,0.164,0.72,0.116,-0.7391
+681,Relicário - Ao Vivo,Cássia Eller,2001,outros,223,0.036,0.751,0.214,0.9887
+682,Resposta,Skank,1998,outros,307,0.0,0.883,0.117,0.9849
+683,Sutilmente,Skank,2008,outros,75,0.274,0.702,0.023,-0.961
+684,Quem Sabe Isso Quer Dizer Amor,Milton Nascimento,2005,outros,255,0.044,0.743,0.213,0.9909
+685,Toda Forma de Amor,Lulu Santos,1988,outros,176,0.278,0.579,0.143,-0.9786
+686,As Coisas Tão Mais Lindas,Cássia Eller,1999,outros,113,0.06,0.677,0.263,0.9698
+687,Amor meu grande amor,Barão Vermelho,1996,outros,141,0.06,0.639,0.301,0.9916
+688,Lanterna Dos Afogados,Cássia Eller,1994,outros,95,0.097,0.841,0.062,-0.6652
+689,Desculpe O Auê - Ao Vivo,Rita Lee,1998,outros,90,0.209,0.603,0.188,-0.1027
+690,É preciso saber viver,Titãs,1998,outros,76,0.185,0.657,0.158,-0.6476
+691,Relicário,Nando Reis,2000,outros,224,0.036,0.751,0.214,0.9887
+692,Ainda Lembro,Marisa Monte,1991,outros,250,0.092,0.685,0.223,0.9849
+693,Luz Dos Olhos - Ao Vivo,Cássia Eller,2001,outros,198,0.042,0.816,0.143,0.9477
+694,Telegrama,Zeca Baleiro,2002,outros,495,0.041,0.866,0.092,0.9831
+695,Se...,Djavan,1992,outros,348,0.138,0.571,0.291,0.9955
+696,Não Vá Embora - 2004 Digital Remaster,Marisa Monte,2000,outros,146,0.27,0.555,0.175,-0.9531
+697,Vilarejo - Ao Vivo,Tribalistas,2019,outros,262,0.024,0.788,0.188,0.9909
+698,O Mundo É Um Moinho - Live,Cazuza,2004,outros,194,0.173,0.619,0.208,0.8991
+699,Por Onde Andei - Ao Vivo,Nando Reis,2004,outros,272,0.121,0.706,0.173,0.9491
+700,Gentileza - 2004 Digital Remaster,Marisa Monte,2000,outros,129,0.047,0.681,0.272,0.9792
+701,Dois Rios,Skank,2003,outros,283,0.039,0.801,0.16,0.9864
+702,O Nosso Amor A Gente Inventa (Estória Romântica),Cazuza,1987,outros,134,0.136,0.682,0.183,0.8537
+703,Pra Você Guardei O Amor,Nando Reis,2009,outros,349,0.059,0.749,0.192,0.9937
+704,Cuide Bem Do Seu Amor,Os Paralamas Do Sucesso,2002,outros,162,0.042,0.738,0.22,0.9861
+705,Muito Estranho (Cuida Bem De Mim) - Ao Vivo Em São Paulo / 2010,Nando Reis,2010,outros,188,0.234,0.703,0.062,-0.9884
+706,Poema,Ney Matogrosso,1999,outros,266,0.161,0.651,0.188,0.9501
+707,Amor pra recomeçar,Frejat,2001,outros,168,0.147,0.462,0.391,0.9944
+708,Lenha,Zeca Baleiro,1999,outros,150,0.216,0.606,0.178,-0.8968
+709,Só Pro Meu Prazer,Leoni,2003,outros,166,0.268,0.517,0.215,-0.7845
+710,Não É Fácil - 2004 Digital Remaster,Marisa Monte,2000,outros,148,0.197,0.512,0.291,0.9692
+711,A Dois Passos Do Paraíso,Blitz,2006,outros,283,0.077,0.734,0.189,0.9904
+712,Somos Quem Podemos Ser,Engenheiros Do Hawaii,1988,outros,191,0.134,0.776,0.09,-0.7972
+713,Ai Que Saudade d'Ocê,Zeca Baleiro,2014,outros,138,0.107,0.748,0.145,0.81
+714,Por Enquanto,Cássia Eller,1990,outros,166,0.044,0.893,0.063,0.296
+715,O Tempo Não Pára,Cazuza,1988,outros,262,0.352,0.533,0.114,-0.9966
+716,A Sua - Ao Vivo,Marisa Monte,2005,outros,130,0.073,0.705,0.222,0.9663
+717,Acima do Sol - Ao Vivo,Skank,2010,outros,242,0.148,0.665,0.186,0.8206
+718,Bem Que Se Quis - Ao Vivo,Marisa Monte,1989,outros,230,0.062,0.67,0.267,0.996
+719,Giz,Legião Urbana,1993,outros,155,0.033,0.708,0.259,0.9883
+720,Estrela,Gilberto Gil,1997,outros,158,0.04,0.67,0.29,0.9907
+721,Malandragem - Ao Vivo,Cássia Eller,2001,outros,254,0.142,0.768,0.089,-0.8762
+722,A Estrada,Cidade Negra,1998,outros,312,0.041,0.83,0.129,0.9776
+723,Só Você e Eu,Vanessa Da Mata,2019,outros,249,0.044,0.65,0.306,0.9972
+724,N,Nando Reis,2006,outros,217,0.081,0.848,0.071,-0.2869
+725,"Na rua, na chuva, na fazenda (Casinha de sapé)",Kid Abelha,1996,outros,127,0.125,0.664,0.212,0.9168
+726,Contra o tempo - Ao vivo,Vander Lee,2003,outros,135,0.111,0.788,0.101,-0.34
+727,Girassol,Alceu Valença,1997,outros,129,0.16,0.766,0.074,-0.9118
+728,Codinome beija-flor - Ao vivo,Barão Vermelho,2005,outros,110,0.118,0.609,0.273,0.9712
+729,Tão Seu,Skank,1996,outros,277,0.132,0.711,0.156,0.9217
+730,Alma,Zélia Duncan,2001,outros,250,0.096,0.82,0.084,-0.7156
+731,Te Ver,Skank,1994,outros,264,0.295,0.639,0.066,-0.9939
+732,Tempo Perdido,Legião Urbana,1998,outros,144,0.236,0.699,0.065,-0.9781
+733,Faroeste Caboclo,Legião Urbana,1998,outros,1218,0.172,0.743,0.084,-0.9986
+734,Será,Legião Urbana,1998,outros,139,0.219,0.63,0.151,-0.8936
+735,"Era um Garoto, Que Como Eu, Amava os Beatles e os Rolling Stones",Engenheiros Do Hawaii,1990,outros,267,0.104,0.811,0.085,-0.7729
+736,Chopis Centis,Mamonas Assassinas,1995,outros,159,0.041,0.682,0.277,0.994
+737,Pelados Em Santos,Mamonas Assassinas,1995,outros,194,0.178,0.659,0.164,-0.0772
+738,Mundo Animal,Mamonas Assassinas,1995,outros,256,0.125,0.81,0.065,-0.9062
+739,Vira-Vira,Mamonas Assassinas,1995,outros,326,0.201,0.752,0.047,-0.9918
+740,Robocop Gay,Mamonas Assassinas,1995,outros,211,0.133,0.69,0.177,0.9352
+741,Lá Vem O Alemão,Mamonas Assassinas,1995,outros,247,0.069,0.776,0.155,0.9652
+742,Eu Sei - Ao Vivo Em São Paulo / 1999,Legião Urbana,1999,outros,100,0.16,0.727,0.113,-0.25
+743,Que Pais É Este,Legião Urbana,1987,outros,127,0.096,0.832,0.072,-0.4784
+744,Ainda É Cedo,Legião Urbana,1998,outros,219,0.145,0.819,0.036,-0.9719
+745,Geração Coca-Cola,Legião Urbana,1998,outros,210,0.162,0.809,0.029,-0.9819
+746,Anna Júlia,Los Hermanos,1999,outros,180,0.067,0.755,0.178,0.9552
+747,Asa Branca,Luiz Gonzaga,2016,outros,156,0.135,0.776,0.09,-0.8343
+748,Gostava Tanto De Você,Tim Maia,2024,outros,233,0.165,0.69,0.145,-0.8544
+749,Envelheço na cidade,Ira!,2012,outros,178,0.082,0.585,0.332,0.9965
+750,Música Urbana - Versão Alternativa,Capital Inicial,1986,outros,206,0.157,0.789,0.054,-0.9735
+751,Inútil,Ultraje a Rigor,1987,outros,179,0.56,0.424,0.017,-0.9988
+752,Terra de Gigantes,Engenheiros Do Hawaii,1987,outros,262,0.094,0.871,0.034,-0.9209
+753,Pintura íntima - Compacto,Kid Abelha,1996,outros,156,0.035,0.591,0.374,0.9976
+754,Um Dia de Domingo,Tim Maia,2014,outros,114,0.02,0.902,0.077,0.7269
+755,Cheia De Charme,Guilherme Arantes,2012,outros,145,0.035,0.607,0.358,0.9945
+756,Eva,Radio Taxi,2016,outros,204,0.055,0.675,0.27,0.9936
+757,Mulher de fases,Raimundos,1999,outros,260,0.105,0.732,0.162,0.8642
+758,Fácil,Jota Quest,1998,outros,148,0.071,0.643,0.286,0.9877
+759,Mulheres,Martinho Da Vila,1996,outros,290,0.081,0.649,0.27,0.9965
+760,Bichos escrotos,Titãs,2012,outros,148,0.037,0.924,0.039,0.1027
+761,2345MEIA78,Gabriel O Pensador,1997,outros,681,0.121,0.792,0.086,-0.978
+762,Tente Outra Vez,Raul Seixas,2015,outros,129,0.205,0.615,0.18,-0.1531
+763,Cowboy Fora Da Lei,Raul Seixas,2000,outros,244,0.149,0.733,0.118,-0.5918
+764,Medo Da Chuva,Raul Seixas,1998,outros,190,0.137,0.764,0.099,-0.5423
+765,Eu Nasci Há 10 Mil Anos Atrás,Raul Seixas,1998,outros,554,0.146,0.753,0.101,-0.9557
+766,Natasha - Ao Vivo,Capital Inicial,2008,outros,273,0.102,0.833,0.065,-0.9357
+767,Tiro Ao Álvaro,Elis Regina,1998,outros,169,0.176,0.824,0.0,-0.9848
+768,Bete balanço - Ao vivo,Barão Vermelho,2012,outros,145,0.174,0.683,0.143,-0.4767
+769,De Volta ao Planeta,Jota Quest,1998,outros,251,0.069,0.906,0.025,-0.846
+770,Além do Horizonte,Jota Quest,2013,outros,197,0.046,0.642,0.312,0.9958
+771,Ciúme - Ao Vivo,Ultraje a Rigor,2005,outros,183,0.156,0.706,0.137,0.2144
+772,Revelação,Fagner,2005,outros,94,0.397,0.579,0.024,-0.9913
+773,Vou Deixar,Skank,2004,outros,209,0.246,0.676,0.078,-0.9867
+774,Olhar 43,RPM,2013,outros,166,0.246,0.69,0.065,-0.9843
+775,Você Não Soube Me Amar,Blitz,2004,outros,458,0.216,0.553,0.231,0.9454
+776,Primeiros Erros (Chove) - Ao Vivo,Capital Inicial,2008,outros,156,0.122,0.868,0.01,-0.9144
+777,Timoneiro,Paulinho Da Viola,1996,outros,247,0.113,0.849,0.038,-0.926
+778,Carinhoso,Elis Regina,2000,outros,155,0.061,0.605,0.334,0.9956
+779,"Não quero dinheiro, só quero amar",Tim Maia,2020,outros,260,0.102,0.652,0.246,0.9912
+780,Tudo Que Vai,Capital Inicial,2022,outros,246,0.019,0.892,0.089,0.9393
+781,À Sua Maneira (De Música Ligera) - Ao Vivo,Capital Inicial,2008,outros,139,0.083,0.704,0.213,0.9743
+782,Amor Maior,Jota Quest,2013,outros,201,0.06,0.322,0.618,0.9998
+783,Ainda Gosto Dela,Skank,2013,outros,336,0.153,0.769,0.077,-0.9643
+784,Marvin - Ao vivo,Titãs,1988,outros,355,0.204,0.67,0.127,-0.9865
+785,Xote da Alegria,Falamansa,2011,outros,211,0.138,0.714,0.147,0.4871
+786,Gita,Raul Seixas,2006,outros,331,0.144,0.738,0.118,-0.8627
+787,Sozinho - Ao Vivo,Caetano Veloso,1998,outros,414,0.316,0.398,0.286,0.1901
+788,"Camila, Camila",Nenhum De Nós,1999,outros,180,0.222,0.742,0.036,-0.9905
+789,Reconvexo - Ao Vivo,Caetano Veloso,2018,outros,178,0.201,0.732,0.068,-0.9497
+790,Trem Das Onze,Demonios Da Garoa,2004,outros,191,0.177,0.732,0.092,-0.9476
+791,Na Sua Estante,Pitty,2005,outros,245,0.221,0.626,0.153,-0.9481
+792,O Teatro Dos Vampiros - Ao Vivo Em São Paulo / 1999,Legião Urbana,1999,outros,248,0.148,0.665,0.187,0.9512
+793,João E Maria,Nara Leão,1994,outros,178,0.142,0.702,0.156,0.5709
+794,Sereníssima - Ao Vivo Em São Paulo / 1999,Legião Urbana,1999,outros,180,0.227,0.633,0.14,-0.9765
+795,Ela Disse Adeus,Os Paralamas Do Sucesso,2015,outros,368,0.069,0.837,0.094,0.897
+796,Ideologia,Cazuza,2020,outros,203,0.091,0.766,0.143,0.7488
+797,Nós vamos invadir sua praia - Avenida,Ultraje a Rigor,1987,outros,276,0.164,0.766,0.069,-0.9659
+798,Despejo Na Favela,Adoniran Barbosa,2000,outros,176,0.189,0.753,0.058,-0.9664
+799,Envelhecer É Uma Arte,Adoniran Barbosa,2001,outros,262,0.093,0.793,0.114,0.8565
+800,Malandragem dá um Tempo,Bezerra Da Silva,1986,outros,424,0.146,0.827,0.026,-0.9936
+801,Cachimbo da Paz (feat. Lulu Santos),Gabriel O Pensador,1997,outros,614,0.17,0.701,0.129,-0.9814
+802,Xote Dos Milagres,Falamansa,2000,outros,330,0.166,0.642,0.192,0.941
+803,Rindo À Toa,Falamansa,2011,outros,246,0.245,0.555,0.2,-0.7494
+804,Índios,Legião Urbana,1986,outros,389,0.152,0.744,0.103,-0.9829
+805,"Carolina, Carol Bela",Toquinho,2007,outros,202,0.034,0.894,0.071,0.8316
+806,Carta aos Missionários,Uns E Outros,1988,outros,153,0.357,0.573,0.07,-0.994
+807,Tic tic nervoso,Magazine,2007,outros,360,0.279,0.7,0.021,-0.9977
+808,Vento Ventania,Biquini Cavadão,1991,outros,237,0.051,0.87,0.079,0.7717
+809,Lágrimas de Crocodilo,João Penca E Seus Miquinhos Amestrados,2000,outros,213,0.209,0.699,0.092,-0.9673
+810,Beat Acelerado,Metrô,1995,outros,181,0.087,0.783,0.13,0.8577
+811,Que Beleza,Tim Maia,2012,outros,224,0.051,0.534,0.415,0.9983
+812,Acenda o farol,Tim Maia,2019,outros,129,0.0,0.943,0.057,0.6597
+813,"Mas, Que Nada!",Jorge Ben Jor,1963,outros,125,0.05,0.827,0.122,0.8458
+814,Fico Assim Sem Você,Claudinho & Buchecha,2002,outros,337,0.278,0.618,0.105,-0.9978
+815,Um Minuto Para O Fim Do Mundo,CPM 22,2005,outros,269,0.156,0.792,0.053,-0.9803
+816,Carla,Ls Jack,2002,outros,193,0.051,0.819,0.13,0.9403
+817,Dias Atrás,CPM 22,2002,outros,142,0.067,0.841,0.092,0.5719
+818,Razões E Emoções,NX Zero,2006,outros,192,0.184,0.603,0.213,0.5647
+819,Brasil,Cazuza,1988,outros,243,0.15,0.723,0.127,-0.7941
+820,Esperando na janela,Gilberto Gil,2000,outros,196,0.259,0.646,0.095,-0.9887
+821,"Dias De Luta, Dias De Gloria",Charlie Brown Jr.,2005,outros,314,0.099,0.579,0.322,0.9986
+822,Ela Vai Voltar (Todos Os Defeitos De Uma Mulher Perfeita),Charlie Brown Jr.,2005,outros,352,0.033,0.812,0.156,0.9934
+823,Céu Azul,Charlie Brown Jr.,2012,outros,268,0.155,0.596,0.249,0.9779
+824,Splish Splash - Versão remasterizada,Roberto Carlos,2004,outros,142,0.034,0.94,0.027,-0.25
+825,É Proibido Fumar - Versão remasterizada,Roberto Carlos,2004,outros,181,0.158,0.575,0.266,0.981
+826,O Calhambeque (Road Hog) - Versão remasterizada,Roberto Carlos,2004,outros,208,0.053,0.877,0.071,0.7624
+827,Quero Que Vá Tudo Pro Inferno - Versão remasterizada,Roberto Carlos,2004,outros,211,0.293,0.597,0.11,-0.9949
+828,Eu Te Darei o Céu - Versão remasterizada,Roberto Carlos,2004,outros,245,0.039,0.462,0.499,0.9994
+829,Nossa Canção - Versão remasterizada,Roberto Carlos,2004,outros,120,0.059,0.572,0.369,0.9897
+830,Namoradinha de um Amigo Meu - Versão remasterizada,Roberto Carlos,2004,outros,175,0.168,0.692,0.14,-0.5927
+831,As Canções Que Você Fez Pra Mim - Versão remasterizada,Roberto Carlos,2004,outros,171,0.12,0.723,0.157,0.7659
+832,As Curvas da Estrada de Santos - Versão remasterizada,Roberto Carlos,2004,outros,144,0.109,0.759,0.133,0.5719
+833,Emoções - Versão Remasterizada,Roberto Carlos,2005,outros,162,0.051,0.671,0.278,0.99
+834,Malandro É Malandro E Mané É Mané,Bezerra Da Silva,2000,outros,374,0.175,0.795,0.03,-0.9912
+835,Até Quando Esperar,Plebe Rude,1986,outros,179,0.159,0.556,0.285,0.9874
+836,A mais pedida (feat. Érika Martins),Raimundos,1999,outros,228,0.143,0.692,0.165,0.9153
+837,Conselho,Almir Guineto,1999,outros,101,0.194,0.678,0.127,-0.6908
+838,Polícia,Titãs,1986,outros,164,0.171,0.714,0.115,-0.5466
+839,Lugar Ao Sol,Charlie Brown Jr.,2001,outros,262,0.05,0.514,0.436,0.9991
+840,Proibida Pra Mim (Grazon),Charlie Brown Jr.,1997,outros,207,0.147,0.495,0.358,0.9975
+841,Se Eu Pudesse Conversar Com Deus,Antonio Marcos,1995,outros,136,0.155,0.604,0.241,0.8808
+842,O Homem de Nazareth,Antonio Marcos,2005,outros,253,0.151,0.671,0.178,0.9432
+843,Sou Boy,Magazine,2000,outros,280,0.051,0.877,0.071,0.6535
+844,Dias de luta,Ira!,1986,outros,158,0.047,0.872,0.08,0.7469
+845,Mamma Maria (Mamma Maria),Grafite,1995,outros,192,0.118,0.786,0.096,-0.5499
+846,A Semente,Bezerra Da Silva,1987,outros,130,0.201,0.735,0.064,-0.9442
+847,Sequestraram Minha Sogra,Bezerra Da Silva,1991,outros,223,0.117,0.873,0.01,-0.9623
+848,Tem Coca Aí Na Geladeira,Bezerra Da Silva,2000,outros,142,0.211,0.702,0.087,-0.9612
+849,Quando o Morcego Doar Sangue,Bezerra Da Silva,1990,outros,263,0.089,0.826,0.085,0.4003
+850,Overdose de Cocada,Bezerra Da Silva,1993,outros,162,0.158,0.575,0.267,0.976
+851,Na Hora da Dura,Bezerra Da Silva,1987,outros,211,0.183,0.708,0.108,-0.9661
+852,Pastor Trambiqueiro,Bezerra Da Silva,1991,outros,505,0.168,0.544,0.288,0.9964
+853,Mudo Caguete,Bezerra Da Silva,1990,outros,147,0.066,0.836,0.099,0.6597
+854,Defunto Grampeado,Bezerra Da Silva,1986,outros,236,0.049,0.808,0.143,0.9738
+855,Até O Fim - Ao Vivo,Engenheiros Do Hawaii,2004,outros,153,0.199,0.752,0.049,-0.9764
+856,De Janeiro a Janeiro,Nando Reis,2013,outros,184,0.114,0.73,0.156,0.8689
+857,Equalize,Pitty,2003,outros,267,0.061,0.743,0.196,0.9832
+858,Última Canção,Paulo Sérgio,2003,outros,183,0.157,0.578,0.265,0.9713
+859,Hoje A Noite Não Tem Luar (Hoy Me Voy Para México) - Ao Vivo Em São Paulo / 1999,Legião Urbana,1999,outros,141,0.103,0.673,0.224,0.9683
+860,Papo de Jacaré,Carlinhos P. O. Box,1998,outros,480,0.111,0.793,0.096,0.5271
+861,O Xote das Meninas (Ela Só Quer Só Pensa em Namorar),Luiz Gonzaga,2011,outros,294,0.088,0.79,0.122,0.0
+862,A Vida do Viajante (feat. Gonzaguinha),Luiz Gonzaga,2012,outros,339,0.038,0.848,0.113,0.9803
